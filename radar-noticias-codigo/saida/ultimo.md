@@ -1,77 +1,79 @@
 # Radar de Notícias — 2026-11-28
-*Fechado às 13:23 (horário de Brasília) · 1132 matérias lidas · 640 pautas identificadas · 18 fontes ativas*
+*Fechado às 19:35 (horário de Brasília) · 1101 matérias lidas · 624 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Palmeiras tenta dar o troco no Estudiantes e levar 1ª Libertadores sob Leila**  
-notícia `92` · esporte · Brasil · 5 veículos · Folha de S.Paulo  
-Palmeiras e Estudiantes decidem na tarde de sábado (28) a Copa Libertadores de 2026. A final em jogo único está marcada para o estádio Centenario, em Montevidéu, no Uruguai, onde os mesmos times disputaram o título de 1968. Leia mais (11/27/2026 - 23h00)  
+**1. PF prende Augusto Lima, ex-CEO do Banco Master, em Brasília**  
+notícia `94` · cotidiano · Brasil · 4 veículos · g1  
+Augusto Ferreira Lima, em imagem de janeiro de 2025 Reprodução/Instagram A Polícia Federal prendeu neste sábado (28) o ex-CEO do Banco Master Augusto Lima. O empresário foi detido por volta das 17h30, em Brasília. Augusto Lima já tinha sido preso na primeira f  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; 5 matérias em 0.5h  
+*Sinais:* corroboração █████████· · recência ██████████ · calor ██████████  
+> ⚠️ Há investigação em curso: fale "suspeito de", "segundo a polícia" — nunca afirme culpa.  
+[Ler na fonte](https://g1.globo.com/df/distrito-federal/noticia/2026/11/28/pf-prende-augusto-lima-ex-socio-do-master-por-descumprimento-de-medidas-cautelares.ghtml)  
+Cobertura: [g1](https://g1.globo.com/df/distrito-federal/noticia/2026/11/28/pf-prende-augusto-lima-ex-socio-do-master-por-descumprimento-de-medidas-cautelares.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml) · [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/28/pf-prende-augusto-lima-ex-scio-de-vorcaro-em-nova-fase-da-operao-compliance-zero.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/)  
+
+**2. Globo chega aos 27 pontos de audiência com quarto titulo do Palmeiras na Libertadores**  
+notícia `93` · esporte · Brasil · 5 veículos · Folha de S.Paulo  
+A final da Libertadores que consagrou o quarto título do Palmeiras neste sábado (28) marcou boa audiência para a Globo . ESPN e GE TV também mostraram a partida em plataformas diferentes. Leia mais (11/28/2026 - 19h11)  
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/globo-chega-aos-26-pontos-de-audiencia-com-quarto-titulo-do-palmeiras-na-libertadores.shtml)  
+Cobertura: [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/globo-chega-aos-26-pontos-de-audiencia-com-quarto-titulo-do-palmeiras-na-libertadores.shtml) · [CNN Brasil (5)](https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/) · [ge (Globo Esporte) (11)](https://ge.globo.com/sp/futebol/libertadores/jogo/28-11-2026/palmeiras-estudiantes-lp.ghtml) · [Poder360](https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-libertadores-e-fatura-r-1988-milhoes-em-premiacoes/) · [Exame](https://exame.com/esporte/palmeiras-vence-estudiantes-por-1-a-0-e-conquista-a-libertadores-em-montevideu/)  
+
+**3. Sob risco de perder o poder, Netanyahu faz apelo de unidade ao rival Eisenkot**  
+notícia `92` · politica · Brasil · 5 veículos · Folha de S.Paulo  
+O primeiro-ministro de Israel , Binyamin Netanyahu , disse neste sábado (28) que estaria disposto a abrir mão temporariamente do poder em um governo de unidade liderado por Gadi Eisenkot, o mais recente sinal de que o ex-chefe militar pode estar perto de forma  
 *Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/palmeiras-tenta-dar-o-troco-no-estudiantes-e-levar-1a-libertadores-sob-leila.shtml)  
-Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/palmeiras-tenta-dar-o-troco-no-estudiantes-e-levar-1a-libertadores-sob-leila.shtml) · [InfoMoney](https://www.infomoney.com.br/esportes/palmeiras-estudiantes-onde-assistir-final-libertadores/) · [CNN Brasil (4)](https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/gustavo-gomez-lidera-palmeiras-em-busca-do-tetra-na-libertadores/) · [ge (Globo Esporte) (2)](https://ge.globo.com/sp/futebol/libertadores/jogo/28-11-2026/palmeiras-estudiantes-lp.ghtml) · [Exame (2)](https://exame.com/esporte/relembre-as-sete-finais-do-palmeiras-na-historia-da-libertadores/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml)  
+Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/28/netanyahu-sugere-sistema-de-rodizio-no-comando-de-israel-e-diz-que-aceita-que-eisenkot-seja-primeiro-ministro.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/netanyahu-propoe-acordo-de-rodizio-com-rival-para-liderar-israel/) · [Exame](https://exame.com/mundo/netanyahu-e-eisenkot-se-reunem-no-domingo-para-negociar-governo-de-uniao-em-israel/)  
 
-**2. Tribunal rejeita pedido da Argentina para suspender atividades petrolíferas perto das Malvinas**  
-notícia `92` · economia · Brasil · 5 veículos · Folha de S.Paulo  
-Um tribunal internacional rejeitou, neste sábado (28), o pedido da Argentina de medidas cautelares para suspender as perfurações de petróleo autorizadas pelo Reino Unido nas proximidades das Ilhas Malvinas. Leia mais (11/28/2026 - 13h02)  
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/tribunal-rejeita-pedido-da-argentina-para-suspender-atividades-petroliferas-perto-das-malvinas.shtml)  
-Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/tribunal-rejeita-pedido-da-argentina-para-suspender-atividades-petroliferas-perto-das-malvinas.shtml) · [g1 (2)](https://g1.globo.com/mundo/noticia/2026/11/28/argentina-perde-tentativa-de-barrar-exploracao-de-petroleo-nas-ilhas-malvinas.ghtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/28/tribunal-rejeita-pedido-da-argentina-para-interromper-atividades-petroliferas-do-reino-unido-perto-das-malvinas.ghtml) · [RFI Brasil](https://www.rfi.fr/br/am%C3%A9ricas/20261128-londres-pede-que-argentina-encerre-press%C3%A3o-econ%C3%B4mica-sobre-as-malvinas-ap%C3%B3s-decis%C3%A3o-de-tribunal-do-mar) · [Exame](https://exame.com/mundo/argentina-perde-na-justica-internacional-tentativa-de-barrar-exploracao-de-petroleo-nas-malvinas/)  
-
-**3. Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros**  
-notícia `92` · tecnologia · Brasil · 10 veículos · g1  
-Black Friday: vale checar ofertas na IA? Ferramentas falham em quase metade dos testes Um dia depois da Black Friday, 36 dos 74 produtos monitorados pelo Guia de Compras do g1 seguem com descontos (48% do total), e outros 32 ficaram mais caros (43% do total).   
-*Por que entrou:* 10 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-[Ler na fonte](https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml)  
-Cobertura: [g1 (8)](https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml) · [Folha de S.Paulo (6)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/black-friday-movimenta-lojas-e-eleva-busca-por-eletronicos-e-itens-do-lar.shtml) · [Valor Econômico (10)](https://valor.globo.com/empresas/noticia/2026/11/28/compras-online-na-black-friday-chegam-a-us-131-bi-nos-eua-mostra-adobe-analytics.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm4gnjx14j7lo?at_medium=RSS&at_campaign=rss) · [RFI Brasil](https://www.rfi.fr/br/fran%C3%A7a/20261127-an%C3%BAncios-com-canetas-emagrecedoras-falsas-se-multiplicam-na-internet-durante-black-friday) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/negocios/compra-cancelada-na-black-friday-como-fazer-o-estorno-no-cartao-de-credito/)  
-
-**4. Associação de Alzheimer reage à fala de Lula sobre FHC e diz que 'uma pessoa com demência vive'**  
-notícia `91` · saude · Brasil · 6 veículos · Folha de S.Paulo  
-A ABRAz (Associação Brasileira de Alzheimer e Condições Relacionadas) divulgou neste sábado (28) uma carta aberta contra a fala do presidente Lula (PT), que chamou o ex-presidente Fernando Henrique Cardoso de "morto-vivo" ao comentar a doença dele. Leia mais (  
-*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/associacao-de-alzheimer-reage-a-fala-de-lula-sobre-fhc-e-que-diz-que-uma-pessoa-com-demencia-vive.shtml)  
-Cobertura: [Folha de S.Paulo (7)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/associacao-de-alzheimer-reage-a-fala-de-lula-sobre-fhc-e-que-diz-que-uma-pessoa-com-demencia-vive.shtml) · [g1 (4)](https://g1.globo.com/politica/noticia/2026/11/28/lula-se-desculpa-por-fala-sobre-fhc-cometi-uma-gafe-muito-ruim.ghtml) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/lula-pede-desculpas-famlia-de-fhc-aps-chamar-ex-presidente-de-morto-vivo.ghtml) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/politica/lula-pede-desculpas-apos-chamar-fhc-de-morto-vivo-em-agenda-presidencial/) · [Poder360](https://www.poder360.com.br/poder-governo/lula-pede-desculpas-por-chamar-fhc-de-morto-vivo/) · [Exame](https://exame.com/brasil/lula-pede-desculpas-apos-chamar-fhc-de-morto-vivo-foi-uma-falha-minha/)  
-
-**5. Flávio Bolsonaro tenta ditar ritmo da direita 1 mês após fuga aos EUA, mas vê liderança abalada**  
-notícia `90` · politica · Brasil · 6 veículos · Folha de S.Paulo  
-O senador Flávio Bolsonaro ( PL -RJ) completa neste sábado (28) um mês longe do Brasil. Nesse período nos Estados Unidos, o candidato derrotado à Presidência segue tentando ditar o ritmo da direita, mas aliados reconhecem que a sua influência sobre a oposição   
+**4. 'INSS do Reino Unido' tem site retirado do ar após 'incidente cibernético'**  
+notícia `90` · economia · Brasil · 6 veículos · Folha de S.Paulo  
+O Departamento de Trabalho e Pensões do Reino Unido informou nesta sexta-feira (27) que retirou alguns serviços do ar após um "incidente cibernético", em meio ao aumento de ataques e ameaças cibernéticas em todo o mundo. Leia mais (11/27/2026 - 10h07)  
 *Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
-> ⚠️ Conteúdo eleitoral: cite a fonte do dado, separe fato de opinião e evite propaganda.  
-[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/flavio-bolsonaro-tenta-ditar-ritmo-da-direita-1-mes-apos-fuga-aos-eua-mas-ve-lideranca-abalada.shtml)  
-Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/flavio-bolsonaro-tenta-ditar-ritmo-da-direita-1-mes-apos-fuga-aos-eua-mas-ve-lideranca-abalada.shtml) · [g1](https://g1.globo.com/politica/noticia/2026/11/27/dino-suspende-tramitacao-de-emendas-de-flavio-bolsonaro-para-2027-ministro-pediu-que-senado-explique-atuacao-do-senador-de-fora-do-pais.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/27/dino-manda-suspender-imediatamente-emendas-de-flavio-bolsonaro-indicadas-apos-ele-deixar-o-brasil.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/flavio-critica-dino-e-diz-que-suspensao-de-emendas-e-malandragem-juridica/) · [Intercept Brasil](https://www.intercept.com.br/2026/11/28/lideranca-direita-familia-bolsonaro-bolsonarismo/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/11/inss-do-reino-unido-tem-site-retirado-do-ar-apos-incidente-cibernetico.shtml)  
+Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/11/inss-do-reino-unido-tem-site-retirado-do-ar-apos-incidente-cibernetico.shtml) · [g1 (2)](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/27/reino-unido-tira-servicos-do-ar-apos-incidente-cibernetico-em-orgao-que-paga-aposentadorias.ghtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/28/sistema-de-penses-do-reino-unido-alvo-de-ciberataque.ghtml) · [InfoMoney](https://www.infomoney.com.br/mundo/reino-unido-departamento-de-trabalho-e-pensoes-confirma-ciberataque-a-sistemas/) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/ataque-cibernetico-atinge-departamento-de-aposentadorias-do-reino-unido/) · [Euronews (português) (3)](https://pt.euronews.com/video/2026/11/27/ue-e-reino-unido-quebram-gelo-mas-permanecem-pontos-de-discordia)  
 
-**6. Confrontos em Tirana entre polícia e manifestantes que exigem demissão de Edi Rama**  
-notícia `63` · politica · Mundo · 1 veículo · Euronews (português)  
-Manifestantes e polícia confrontaram-se sábado na capital albanesa, enquanto milhares de participantes em protestos antigovernamentais exigiam a demissão do primeiro-ministro Edi Rama.  
-*Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
-*Sinais:* corroboração ████······ · recência ██████████ · calor ████······  
-[Ler na fonte](https://pt.euronews.com/2026/11/28/confrontos-em-tirana-entre-policia-e-manifestantes-que-exigem-demissao-de-edi-rama)  
+**5. Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025**  
+notícia `89` · tecnologia · Brasil · 12 veículos · Folha de S.Paulo  
+A Black Friday desta sexta-feira (27) movimentou mais de R$ 5,4 bilhões em compras online, um avanço de 3% em relação ao faturamento registrado na mesma data de 2025. As promoções geraram 10,5 milhões de pedidos, 10,5% a mais do que no ano passado. Leia mais (  
+*Por que entrou:* 12 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência ████████·· · calor ████████··  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/black-friday-movimenta-r-54-bi-em-compras-online-alta-de-3-em-relacao-a-2025.shtml)  
+Cobertura: [Folha de S.Paulo (7)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/black-friday-movimenta-r-54-bi-em-compras-online-alta-de-3-em-relacao-a-2025.shtml) · [g1 (7)](https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml) · [Valor Econômico (8)](https://valor.globo.com/empresas/noticia/2026/11/28/black-friday-perde-flego-e-cresce-s-3-pontos-percentuais-na-sexta-feira.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm4gnjx14j7lo?at_medium=RSS&at_campaign=rss) · [InfoMoney](https://www.infomoney.com.br/consumo/black-friday-comercio-eletronico-movimenta-r-545-bi-na-6a-alta-anual-de-3/) · [RFI Brasil](https://www.rfi.fr/br/fran%C3%A7a/20261127-an%C3%BAncios-com-canetas-emagrecedoras-falsas-se-multiplicam-na-internet-durante-black-friday)  
+
+**6. Milhares voltam às ruas na França em protestos contra violência de gênero e alta do custo de vida**  
+notícia `64` · politica · Mundo · 2 veículos · RFI Brasil  
+Mobilizações reuniram cerca de 44 mil pessoas em diversas cidades francesas neste sábado (28), segundo o Ministério do Interior. Os atos, organizados logo após o Dia Internacional de Luta contra a Violência contra as Mulheres, ocorreram em meio a uma onda de m  
+*Por que entrou:* 2 veículos cobrindo; ainda fresca; fonte RFI Brasil  
+*Sinais:* corroboração ██████···· · recência ███████··· · calor ████······  
+[Ler na fonte](https://www.rfi.fr/br/fran%C3%A7a/20261128-milhares-voltam-%C3%A0s-ruas-na-fran%C3%A7a-em-protestos-contra-viol%C3%AAncia-de-g%C3%AAnero-e-alta-do-custo-de-vida)  
+Cobertura: [RFI Brasil](https://www.rfi.fr/br/fran%C3%A7a/20261128-milhares-voltam-%C3%A0s-ruas-na-fran%C3%A7a-em-protestos-contra-viol%C3%AAncia-de-g%C3%AAnero-e-alta-do-custo-de-vida) · [Euronews (português)](https://pt.euronews.com/2026/11/27/franca-governo-sob-pressao-de-policias-e-estudantes-em-protesto)  
 
 ## Reserva (não entrou hoje)
 
-- `88` Lula elogia Cleitinho e diz que Brasil precisa de 'gente do povo' no governo: 'Figura especial' — *ficou fora do corte*
-- `88` Assista ao JAP1 deste sábado (28) — *ficou fora do corte*
-- `88` Por que a China não está disposta a ser a próxima líder climática mundial — *ficou fora do corte*
-- `87` Pedido de casamento, campo tomado por torcedores e mais: veja momentos emocionantes após Vila N — *ficou fora do corte*
-- `87` OpenAI processa Apple e acusa empresa de roubar segredos comerciais e bloquear fornecedores — *ficou fora do corte*
-- `86` Fazenda deve iniciar transição na próxima semana e apresentar a Trabuco propostas de ajuste — *ficou fora do corte*
-- `86` Argentina aprova lei contra bets, que proíbe patrocínio no esporte — *ficou fora do corte*
-- `86` 'Minha filha virou moeda de troca', diz mãe de jogadora brasileira presa na Rússia — *ficou fora do corte*
+- `88` Terremoto de magnitude 5 atinge a costa de Los Angeles — *ficou fora do corte*
+- `88` O que está em jogo para brasileiros na eleição da Espanha — *ficou fora do corte*
+- `88` PGR opina contra obrigar governo Lula a avalizar empréstimo para salvar BRB — *ficou fora do corte*
+- `87` Lula vai se reunir com ministros do STF e Alcolumbre, que indica Salomão para a corte — *ficou fora do corte*
+- `86` Cleitinho é 'figura especial' e 'fenômeno na política' de MG, diz Lula — *ficou fora do corte*
+- `85` Associação de Alzheimer reage à fala de Lula sobre FHC e diz que 'uma pessoa com demência vive' — *ficou fora do corte*
+- `84` Ministro Waldez Góes passa por cirurgia de urgência no Amapá — *ficou fora do corte*
+- `84` Brasileira presa na Rússia costura uniformes para soldados lutarem na Ucrânia, diz defesa — *ficou fora do corte*
 
 ## Já foi pauta nos últimos dias
 
 - Por que Lula escolheu Trabuco? — *ja foi pauta em 2026-11-26*
+- Milei diz não ter interesse em ser convidado para a posse de Lula — *ja foi pauta em 2026-11-27*
 
 ## Fontes que não responderam
 
-- Estadão: `HTTP 404`
 - UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
+- Estadão: `HTTP 404`
 - CNN Brasil Internacional: `HTTP 404`
 - Nexo Jornal: `HTTP 404`
 
