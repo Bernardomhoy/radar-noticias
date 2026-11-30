@@ -1,68 +1,70 @@
 # Radar de Notícias — 2026-11-29
-*Fechado às 17:50 (horário de Brasília) · 918 matérias lidas · 586 pautas identificadas · 18 fontes ativas*
+*Fechado às 23:39 (horário de Brasília) · 889 matérias lidas · 560 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Eleições na Espanha: PP, de centro-direita, lidera início da apuração**  
-notícia `93` · politica · Brasil · 9 veículos · g1  
-Pedro Sánchez, Ada Colau, Santiago Abascal e Alberto Núñez Feijóo são os principais candidatos na eleição espanhola Reuters A apuração das eleições parlamentares na Espanha começou neste domingo (29), após o encerramento da votação em todo o país. Com 32,73% d  
+**1. Morre o deputado Eunício Oliveira, que presidiu o Senado e foi ministro de Lula**  
+notícia `96` · politica · Brasil · 5 veículos · Folha de S.Paulo  
+Morreu neste domingo (29) aos 74 anos o deputado federal Eunício Oliveira (MDB-CE), que foi presidente do Senado Federal e ministro das Comunicações. Leia mais (11/29/2026 - 21h59)  
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; 7 matérias em 0.56h  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ██████████  
+> ⚠️ Pauta com vítimas: tom sóbrio, sem trilha animada e sem close em dor alheia.  
+[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml) · [g1](https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/29/morre-euncio-oliveira-deputado-federal-e-ex-presidente-do-senado-aos-74-anos.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/) · [Poder360 (2)](https://www.poder360.com.br/poder-congresso/politicos-lamentam-a-morte-de-eunicio-oliveira/)  
+
+**2. Cyber Monday, a 'xepa' da Black Friday, deve girar R$ 1,8 bi em vendas online, diz pesquisa**  
+notícia `91` · ciencia · Brasil · 7 veículos · Folha de S.Paulo  
+A Cyber Monday desta segunda-feira (30) deve movimentar cerca de R$ 1,8 bilhão em vendas nos canais digitais do país, estima um levantamento da empresa Confi por meio da plataforma Neotrust feito a pedido da Folha . A projeção aponta para um crescimento nomina  
+*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/cyber-monday-a-xepa-da-black-friday-deve-girar-r-18-bi-em-vendas-online-diz-pesquisa.shtml)  
+Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/cyber-monday-a-xepa-da-black-friday-deve-girar-r-18-bi-em-vendas-online-diz-pesquisa.shtml) · [g1 (2)](https://g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml) · [Valor Econômico (3)](https://valor.globo.com/empresas/noticia/2026/11/29/aps-sexta-feira-fraca-sbado-da-black-friday-tem-queda-nas-vendas.ghtml) · [InfoMoney (2)](https://www.infomoney.com.br/mundo/vendas-no-varejo-dos-eua-sobem-58-na-black-friday-de-2026-diz-mastercard/) · [Euronews (português)](https://pt.euronews.com/2026/11/28/greve-global-na-amazon-une-trabalhadores-de-20-paises-na-black-friday) · [TecMundo](https://www.estadao.com.br/tecmundo/voxel/star-wars-zero-company-e-mais-jogos-para-pc-com-ate-95-off-na-black-friday-da-steam/)  
+
+**3. PP vence na Espanha, e aliança com o Vox pode levar a extrema direita ao governo pela primeira vez desde Franco**  
+notícia `91` · politica · Brasil · 9 veículos · g1  
+Pedro Sanchéz reconhece derrota na Espanha O Partido Popular (PP), de centro-direita, venceu as eleições da Espanha neste domingo (29) e consquistou a maior bancada do Congresso. O partido tem, junto com o Vox, de extrema direita, cadeiras suficientes para ele  
 *Por que entrou:* 9 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
 > ⚠️ Conteúdo eleitoral: cite a fonte do dado, separe fato de opinião e evite propaganda.  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml)  
-Cobertura: [g1 (10)](https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/o-que-esta-em-jogo-para-brasileiros-na-eleicao-da-espanha.shtml) · [BBC News Brasil (2)](https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss) · [Valor Econômico (2)](https://valor.globo.com/mundo/noticia/2026/11/29/comparecimento-de-eleitores-na-espanha-chega-a-455-pontos-percentuais-at-agora-acima-da-eleio-de-2023.ghtml) · [RFI Brasil (2)](https://www.rfi.fr/br/europa/20261129-espanha-registra-mobiliza%C3%A7%C3%A3o-recorde-em-elei%C3%A7%C3%A3o-legislativa-decisiva-para-pedro-s%C3%A1nchez) · [InfoMoney](https://www.infomoney.com.br/mundo/espanha-comparecimento-em-eleicao-chega-a-68-as-18h-acima-de-2023-mostram-dados/)  
+[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml)  
+Cobertura: [g1 (10)](https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml) · [Folha de S.Paulo (5)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/boca-de-urna-na-espanha-indica-vitoria-da-direita-que-pode-governar-com-a-ultradireita.shtml) · [BBC News Brasil (3)](https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss) · [Valor Econômico (2)](https://valor.globo.com/mundo/noticia/2026/11/29/comparecimento-de-eleitores-na-espanha-chega-a-455-pontos-percentuais-at-agora-acima-da-eleio-de-2023.ghtml) · [Agência Brasil Internacional](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita) · [RFI Brasil](https://www.rfi.fr/br/europa/20261128-espanha-vai-%C3%A0s-urnas-em-elei%C3%A7%C3%A3o-legislativa-que-pode-fortalecer-a-guinada-%C3%A0-direita-na-europa)  
 
-**2. Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal**  
-notícia `91` · mundo · Brasil · 5 veículos · g1  
-Irã exibe arsenal militar em exposição em Teerã O Irã utilizou a rede de internet via satélite Starlink, controlada pelo bilionário Elon Musk, em operações militares contra forças dos Estados Unidos no Oriente Médio, segundo uma reportagem publicada pelo jorna  
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml)  
-Cobertura: [g1](https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/28/ir-usou-starlink-de-musk-para-apoiar-ataques-contra-os-eua-diz-jornal.ghtml) · [InfoMoney](https://www.infomoney.com.br/mundo/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-alvos-americanos/) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/tecnologia/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-forcas-dos-eua/) · [Poder360](https://www.poder360.com.br/poder-tech/spacex-nega-uso-de-starlink-por-forcas-iranianas/)  
-
-**3. Black Friday: qual loja ofereceu mais descontos?**  
-notícia `91` · ciencia · Brasil · 7 veículos · g1  
-Black Friday 2026: Guia de Compras do g1 monitora os preços de 74 produtos g1 As lojas on-line Amazon e Magalu dominaram os descontos em produtos na Black Friday, de acordo com o levantamento de preços de 74 itens feitos pelo Guia de Compras do g1. Foi o terce  
-*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml)  
-Cobertura: [g1 (2)](https://g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/black-friday-movimenta-r-54-bi-em-compras-online-alta-de-3-em-relacao-a-2025.shtml) · [Valor Econômico (5)](https://valor.globo.com/empresas/noticia/2026/11/29/aps-sexta-feira-fraca-sbado-da-black-friday-tem-queda-nas-vendas.ghtml) · [Euronews (português)](https://pt.euronews.com/2026/11/28/greve-global-na-amazon-une-trabalhadores-de-20-paises-na-black-friday) · [Tecnoblog (2)](https://tecnoblog.net/achados/smart-tv-tcl-65c7l-aparece-mais-barata-em-ate-12x-sem-juros-na-black-friday/) · [TecMundo (2)](https://www.estadao.com.br/tecmundo/voxel/star-wars-zero-company-e-mais-jogos-para-pc-com-ate-95-off-na-black-friday-da-steam/)  
-
-**4. Pluxee cancela cartões virtuais após acesso indevido a dados de usuários; entenda**  
-notícia `90` · tecnologia · Brasil · 4 veículos · g1  
-Pluxee Divulgação A Pluxee, empresa de benefícios como vale-refeição e vale-alimentação, cancelou cartões virtuais de parte de seus usuários após identificar um acesso não autorizado a seus sistemas no Brasil. O incidente foi detectado na última quarta-feira (  
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração █████████· · recência ██████████ · calor ████████··  
-[Ler na fonte](https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/pluxee-cartoes-virtuais.ghtml)  
-Cobertura: [g1](https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/pluxee-cartoes-virtuais.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/pluxee-sofre-incidente-de-seguranca-envolvendo-cpfs-e-dados-de-cartoes-de-clientes.shtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca) · [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/11/29/pluxee-cancela-cartes-virtuais-aps-acesso-indevido-aos-sistemas.ghtml)  
-
-**5. Chuvas provocam inundações e deslizamentos em MG**  
-notícia `89` · meio-ambiente · Brasil · 4 veículos · Folha de S.Paulo  
-Fortes chuvas provocaram inundações e deslizamentos de terra em municípios de Minas Gerais durante a noite deste sábado (28) e a madrugada deste domingo (29). Não há registro de mortes até o momento. Leia mais (11/29/2026 - 17h08)  
+**4. Escolha de Trabuco para Fazenda fortalece Lula nas redes, que alcança 77,6% de popularidade digital**  
+notícia `88` · economia · Brasil · 4 veículos · Folha de S.Paulo  
+O anúncio de Luiz Carlos Trabuco para comandar o Ministério da Fazenda gerou 28.345.112 impactos nas redes sociais em menos de 24 horas, segundo levantamento da Ativaweb DataLab. O estudo considerou publicações e comentários no Facebook , Instagram , X, TikTok  
 *Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração █████████· · recência █████████· · calor ████████··  
-[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/chuvas-provocam-inundacoes-e-deslizamentos-em-mg.shtml)  
-Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/chuvas-provocam-inundacoes-e-deslizamentos-em-mg.shtml) · [g1 (2)](https://g1.globo.com/mg/zona-da-mata/noticia/2026/11/29/juiz-de-fora-tem-novo-alerta-de-chuvas-intensas-com-risco-de-alagamentos-e-deslizamentos.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/nacional/sudeste/mg/matias-barbosa-mg-decreta-emergencia-por-fortes-chuvas-e-alagamentos/)  
+*Sinais:* corroboração █████████· · recência █████████· · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/escolha-de-trabuco-para-fazenda-fortalece-lula-nas-redes-que-alcanca-776-de-popularidade-digital.shtml)  
+Cobertura: [Folha de S.Paulo (10)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/escolha-de-trabuco-para-fazenda-fortalece-lula-nas-redes-que-alcanca-776-de-popularidade-digital.shtml) · [g1 (4)](https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml) · [Valor Econômico (3)](https://valor.globo.com/financas/intraday/post/2026/11/trabuco-na-fazenda-faz-mercado-retomar-discussao-de-cortes-na-selic.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco)  
 
-**6. Três vezes vice-campeã mundial, surfista brasileira Chloé Calmon volta a Portugal para ensinar longboard**  
-notícia `63` · mundo · Mundo · 1 veículo · RFI Brasil  
-Referência do longboard mundial, a surfista brasileira Chloé Calmon retorna a Portugal para compartilhar sua experiência com surfistas de diferentes países. Convidada para conduzir um treinamento em Viana do Castelo, a três vezes vice-campeã mundial relembra o  
-*Por que entrou:* publicada nas últimas horas; fonte RFI Brasil; só RFI Brasil publicou  
-*Sinais:* corroboração ████······ · recência █████████· · calor ████······  
-[Ler na fonte](https://www.rfi.fr/br/podcasts/esporte-em-foco/20261129-tr%C3%AAs-vezes-vice-campe%C3%A3-mundial-surfista-brasileira-chlo%C3%A9-calmon-volta-a-portugal-para-ensinar-longboard)  
+**5. Foguete sul-coreano é lançado em teste em Alcântara (MA)**  
+notícia `88` · cotidiano · Brasil · 5 veículos · Folha de S.Paulo  
+A FAB (Força Aérea Brasileira) confirmou o lançamento de um foguete sul-coreano a partir do CLA (Centro de Lançamento de Alcântara), no Maranhão , na tarde deste domingo (29). Leia mais (11/29/2026 - 20h34)  
+*Por que entrou:* 5 veículos cobrindo; ainda fresca; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência ████████·· · calor ████████··  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/foguete-sul-coreano-e-lancado-em-teste-em-alcantara-ma.shtml)  
+Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/foguete-sul-coreano-e-lancado-em-teste-em-alcantara-ma.shtml) · [g1](https://g1.globo.com/ma/maranhao/noticia/2026/11/29/foguete-sul-coreano-tem-voo-de-teste-bem-sucedido-em-alcantara-apos-duas-missoes-frustradas.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao) · [CNN Brasil](https://www.cnnbrasil.com.br/ciencia/foguete-sul-coreano-e-lancado-com-sucesso-em-alcantara-teste-validou-propulsao-e-controle-de-voo-nova-operacao-ocorre-em-dezembro/) · [TecMundo](https://www.estadao.com.br/tecmundo/stem/apos-falha-em-agosto-foguete-sul-coreano-tera-nova-tentativa-de-lancamento-no-maranhao/)  
+
+**6. ‘Nem de esquerda nem de direita’: judoca Teddy Riner defende candidatura à presidência da França**  
+notícia `54` · mundo · Mundo · 1 veículo · RFI Brasil  
+O judoca Teddy Riner concedeu sua primeira entrevista como candidato à presidência da França na noite deste domingo (29). Defendendo o uso de uma “linguagem simples”, ele respondeu às críticas sobre declarações polêmicas que fez a respeito da guerra na Ucrânia  
+*Por que entrou:* fonte RFI Brasil; ainda fresca; só RFI Brasil publicou  
+*Sinais:* corroboração ████······ · recência ██████···· · calor ████······  
+> ⚠️ Conteúdo eleitoral: cite a fonte do dado, separe fato de opinião e evite propaganda.  
+[Ler na fonte](https://www.rfi.fr/br/fran%C3%A7a/20261129-nem-de-esquerda-nem-de-direita-judoca-teddy-riner-defende-candidatura-%C3%A0-presid%C3%AAncia-da-fran%C3%A7a)  
 
 ## Reserva (não entrou hoje)
 
-- `87` 'Pra sempre lembrados': tragédia da Chapecoense completa 10 anos com homenagens e novo memorial — *ficou fora do corte*
-- `86` Principal plataforma de computação em nuvem da Força Aérea dos EUA sofreu ataque hacker, diz ag — *ficou fora do corte*
-- `85` Referendo na Suíça aprova flexibilizar exportação de armas — *ficou fora do corte*
-- `85` Eisenkot esfria perspectiva de governo com Netanyahu após reunião — *ficou fora do corte*
-- `84` Título do Palmeiras faz Athletico e Bahia irem para a Libertadores — *ficou fora do corte*
-- `84` Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto manda — *ficou fora do corte*
-- `84` Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF — *ficou fora do corte*
-- `84` Boca de urna na Espanha indica vitória da direita, que pode governar com a ultradireita — *ficou fora do corte*
+- `90` Macron, Trump e Milei parabenizam Feijóo após vitória do Partido Popular na eleição da Espanha — *cota de politica cheia*
+- `89` Lula desrespeita democracia ao deixar STF desfalcado — *cota de politica cheia*
+- `89` Quem é Alberto Núñez Feijóo, líder de centro-direita que pode assumir o governo da Espanha — *cota de politica cheia*
+- `85` Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo — *ficou fora do corte*
+- `84` 'Pra sempre lembrados': tragédia da Chapecoense completa 10 anos com homenagens e novo memorial — *ficou fora do corte*
+- `84` Com dois gols de Neymar, Santos vence o Vitória e se aproxima da Libertadores — *ficou fora do corte*
+- `84` Trabuco chega a Brasília com um privilégio — *ficou fora do corte*
+- `84` Curto-circuito afeta linha 11-coral no Brás, em SP; vídeos mostram fuga de passageiros — *ficou fora do corte*
 
 ## Fontes que não responderam
 
