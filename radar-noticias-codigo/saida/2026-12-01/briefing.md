@@ -1,69 +1,68 @@
 # Radar de Notícias — 2026-12-01
-*Fechado às 01:10 (horário de Brasília) · 1019 matérias lidas · 611 pautas identificadas · 18 fontes ativas*
+*Fechado às 20:03 (horário de Brasília) · 1117 matérias lidas · 701 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Guinada conservadora na Espanha e o futuro da extrema direita na Europa - O Assunto #1856**  
-notícia `93` · politica · Brasil · 8 veículos · g1  
-Nas eleições gerais do último domingo na Espanha, o Partido Popular (PP), tradicional legenda da direita conservadora liderada por Alberto Núñez Feijóo, saiu vitorioso das urnas, mas precisará de uma aliança inédita com o Vox, partido de extrema direita, para   
-*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**1. Michael Caine deixa duas filhas e tinha mais de 5 mil fotos dos três netos: Conheça a família do ator**  
+notícia `93` · cultura · Brasil · 6 veículos · Folha de S.Paulo  
+O ator Michael Caine, que morreu aos 93 anos nesta terça-feira (1º) , deixou duas filhas: uma de seu primeiro casamento com a atriz Patricia Haines, e outra com Shakira Caine. Ele teve três netos. Leia mais (12/01/2026 - 19h23)  
+*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-[Ler na fonte](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/01/guinada-conservadora-na-espanha-e-o-futuro-da-extrema-direita-na-europa-o-assunto-1856.ghtml)  
-Cobertura: [g1 (22)](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/01/guinada-conservadora-na-espanha-e-o-futuro-da-extrema-direita-na-europa-o-assunto-1856.ghtml) · [Folha de S.Paulo (8)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/11/as-direitas-vencedoras-na-espanha.shtml) · [BBC News Brasil (2)](https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss) · [Agência Brasil Internacional](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita) · [RFI Brasil (4)](https://www.rfi.fr/br/europa/20261130-ap%C3%B3s-derrota-da-esquerda-nas-urnas-pedro-s%C3%A1nchez-deixa-comando-do-psoe-na-espanha) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/cordao-sanitario-contra-extrema-direita-rompeu-na-espanha-diz-especialista/)  
+> ⚠️ Pauta com vítimas: tom sóbrio, sem trilha animada e sem close em dor alheia.  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/michael-caine-deixa-duas-filhas-e-tinha-mais-de-5-mil-fotos-dos-tres-netos-conheca-a-familia-do-ator.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/michael-caine-deixa-duas-filhas-e-tinha-mais-de-5-mil-fotos-dos-tres-netos-conheca-a-familia-do-ator.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm4gnexwv2p9o?at_medium=RSS&at_campaign=rss) · [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/01/michael-caine-vencedor-de-dois-oscars-e-icone-do-cinema-britanico-morre-aos-93-anos.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/pop/cinema/alfred-guerra-e-oscars-quem-foi-o-ator-britanico-michael-caine/) · [Euronews (português)](https://pt.euronews.com/2026/12/01/reino-unido-morre-aos-93-anos-o-actor-michael-caine) · [Canaltech](https://canaltech.com.br/entretenimento/morre-michael-caine-da-trilogia-do-batman-aos-93-anos-relembre-trabalhos/)  
 
-**2. Do avanço das facções à diversificação da atividade criminosa: os desafios de Alckmin na Segurança Pública**  
-notícia `91` · politica · Brasil · 7 veículos · g1  
-Geraldo Alckmin Globo Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o futuro Ministério da Segurança Pública, Geraldo Alckmin terá o desafio de lidar com o avanço do crime pelo território brasileiro e com a diversificação das atividade  
-*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**2. Votação no Senado de nome para o STF neste ano ainda é possível, mas falta indicativo de Lula, diz presidente da CCJ**  
+notícia `92` · politica · Brasil · 8 veículos · Folha de S.Paulo  
+O presidente da CCJ (Comissão de Constituição e Justiça) do Senado , Otto Alencar (PSD-BA), afirma que ainda há tempo hábil em 2026 para que o Senado delibere sobre próxima indicação ao STF (Supremo Tribunal Federal), mas que ainda não houve indicativo do pres  
+*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/01/do-avanco-das-faccoes-a-diversificacao-da-atividade-criminosa-os-desafios-de-alckmin-na-seguranca-publica.ghtml)  
-Cobertura: [g1 (8)](https://g1.globo.com/politica/noticia/2026/12/01/do-avanco-das-faccoes-a-diversificacao-da-atividade-criminosa-os-desafios-de-alckmin-na-seguranca-publica.ghtml) · [Folha de S.Paulo (5)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/bolsonaristas-veem-governo-lula-correndo-risco-com-nomeacao-de-alckmin-para-seguranca.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss) · [Valor Econômico (2)](https://valor.globo.com/politica/noticia/2026/11/30/com-alckmin-lula-idealizou-trio-de-paulistas-na-linha-de-frente-da-seguranca-publica.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica) · [CNN Brasil (3)](https://www.cnnbrasil.com.br/politica/waack-pcc-volta-a-cruzar-o-caminho-politico-de-alckmin/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml)  
+Cobertura: [Folha de S.Paulo (16)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml) · [g1 (12)](https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml) · [Valor Econômico (2)](https://valor.globo.com/politica/noticia/2026/12/01/motta-elogia-alckmin-na-segurana-pblica-e-diz-que-prioridade-combate-a-faces-criminosas.ghtml) · [Agência Brasil (EBC) (4)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/politica/tcu-aponta-falhas-na-coordenacao-da-politica-de-seguranca-publica/)  
 
-**3. BRB assina acordo de confidencialidade com Caixa para avaliar possível investimento ou parceria financeira**  
-notícia `89` · economia · Brasil · 5 veículos · g1  
-Sede do Banco de Brasília (BRB), na capital TV Globo O Banco de Brasília (BRB) informou, em notícia de fato, nesta segunda-feira (30) que assinou um acordo de confidencialidade com a Caixa Econômica Federal para avaliar possíveis alternativas de investimento o  
-*Por que entrou:* 5 veículos cobrindo; ainda fresca; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ████████·· · calor ████████··  
-> ⚠️ Financeiro: não é recomendação de investimento — diga isso na tela.  
-[Ler na fonte](https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/brb-assina-acordo-de-confidencialidade-com-caixa-para-avaliar-possivel-investimento-ou-parceria-financeira.ghtml)  
-Cobertura: [g1 (2)](https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/brb-assina-acordo-de-confidencialidade-com-caixa-para-avaliar-possivel-investimento-ou-parceria-financeira.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/caixa-discute-manter-brb-como-subsidiaria-e-captar-recursos-para-cobrir-eventuais-prejuizos.shtml) · [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/30/brb-confirma-que-fechou-acordo-de-confidencialidade-com-a-caixa.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/negocios/brb-e-caixa-assinam-acordo-de-confidencialidade-sobre-possivel-investimento/) · [Poder360](https://www.poder360.com.br/poder-economia/brb-assina-acordo-com-caixa-para-avaliar-possivel-investimento/)  
+**3. Bradesco corrige informação de currículo de Trabuco e confirma que banqueiro é formado em História, não em Filosofia**  
+notícia `91` · economia · Brasil · 6 veículos · g1  
+O futuro Ministro da Fazenda do Brasil, Luiz Carlos Trabuco, participa do almoço anual da Confederação Brasileira de Bancos (Febraban) para executivos do setor bancário em São Paulo, Brasil, em 1º de dezembro de 2026 REUTERS/Jean Carniel O Bradesco corrigiu um  
+*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
+[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/01/bradesco-corrige-informacao-de-curriculo-de-trabuco.ghtml)  
+Cobertura: [g1 (6)](https://g1.globo.com/politica/noticia/2026/12/01/bradesco-corrige-informacao-de-curriculo-de-trabuco.ghtml) · [Folha de S.Paulo (16)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml) · [Valor Econômico (8)](https://valor.globo.com/empresas/noticia/2026/12/01/para-gustavo-pimenta-presidente-da-vale-trabuco-e-bom-nome-para-o-brasil.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais) · [InfoMoney](https://www.infomoney.com.br/mercados/taxas-sobem-em-correcao-apos-efeito-trabuco-puxadas-por-treasuries-e-petroleo/) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/pt-tenta-se-aproximar-de-luiz-trabuco-apos-criticas/)  
 
-**4. Nvidia anuncia novas medidas de conformidade em meio a pressão do Congresso dos EUA**  
-notícia `88` · mundo · Brasil · 5 veículos · Folha de S.Paulo  
-A Nvidia afirmou nesta segunda-feira (30) que planeja contratar um diretor de conformidade e passar a exigir que compradores de chips no exterior utilizem um software que rastreie a localização de sua tecnologia . Leia mais (11/30/2026 - 19h40)  
+**4. Bolsa recua 2% com pressão de bancos e incertezas do governo Lula; dólar fecha em alta, a R$ 5,59**  
+notícia `91` · economia · Brasil · 5 veículos · Folha de S.Paulo  
+A Bolsa recuou 2% nesta terça-feira (1º), em meio à incerteza dos investidores sobre a composição da futura equipe econômica de Luiz Carlos Trabuco , indicado para o Ministério da Fazenda , à realização de lucros e à alta dos juros futuros. Leia mais (12/01/20  
 *Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ████████·· · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-anuncia-novas-medidas-de-conformidade-em-meio-a-pressao-do-congresso-dos-eua.shtml)  
-Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-anuncia-novas-medidas-de-conformidade-em-meio-a-pressao-do-congresso-dos-eua.shtml) · [Poder360](https://www.poder360.com.br/poder-internacional/nvidia-reforca-controle-de-chips-apos-pressao-do-congresso-nos-eua/) · [Euronews (português)](https://pt.euronews.com/2026/11/30/estados-unidos-congresso-interroga-jensen-huang-por-escandalo-com-a-china) · [TecMundo](https://www.estadao.com.br/tecmundo/big-techs/jensen-huang-agenda-ida-ao-congresso-dos-eua-entenda-o-que-ele-vai-explicar/) · [Olhar Digital](https://olhardigital.com.br/2026/11/30/pro/nvidia-avalia-reformular-conselho-apos-turbulencia-envolvendo-jensen-huang/)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml)  
+Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml) · [g1 (2)](https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas) · [Valor Econômico](https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml) · [Poder360](https://www.poder360.com.br/poder-economia/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/)  
 
-**5. Brasil vence o México no Ibirapuera e garante vaga na Copa do Mundo de basquete**  
-notícia `87` · esporte · Brasil · 4 veículos · Folha de S.Paulo  
-A seleção brasileira masculina de basquete conquistou nesta segunda-feira (30) uma vaga para disputar a Copa do Mundo no Qatar , de 27 de agosto a 12 de setembro de 2027. Leia mais (11/30/2026 - 22h49)  
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração █████████· · recência █████████· · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/brasil-vence-o-mexico-no-ibirapuera-e-garante-vaga-na-copa-do-mundo-de-basquete.shtml)  
-Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/11/brasil-vence-o-mexico-no-ibirapuera-e-garante-vaga-na-copa-do-mundo-de-basquete.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss) · [CNN Brasil](https://www.cnnbrasil.com.br/esportes/basquete/brasil-domina-vence-o-mexico-e-confirma-vaga-na-copa-do-mundo-de-basquete/) · [ge (Globo Esporte) (3)](https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/01/venda-de-ingressos-da-copa-2027-comeca-nesta-terca-com-expectativa-de-recorde-de-publico.ghtml)  
+**5. As supostas fragilidades na tecnologia de criptografia que a Anthropic diz ter descoberto - e o que isso diz sobre o futuro da segurança digital**  
+notícia `90` · tecnologia · Brasil · 8 veículos · g1  
+Logotipo da Anthropic. Dado Ruvic/Reuters A Anthropic disse que um de seus modelos de inteligência artificial (IA) mais recentes encontrou possíveis falhas em algumas das tecnologias de criptografia mais sofisticadas do mundo. A empresa afirmou que a descobert  
+*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
+[Ler na fonte](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/as-supostas-fragilidades-na-tecnologia-de-criptografia-que-a-anthropic-diz-ter-descoberto-e-o-que-isso-diz-sobre-o-futuro-da-seguranca-digital.ghtml)  
+Cobertura: [g1](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/as-supostas-fragilidades-na-tecnologia-de-criptografia-que-a-anthropic-diz-ter-descoberto-e-o-que-isso-diz-sobre-o-futuro-da-seguranca-digital.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-descobre-metodo-teorico-para-resolver-calculos-complexos-usados-em-criptografia.shtml) · [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/01/reino-unido-encontra-mais-de-13-mil-falhas-digitais-com-ajuda-de-ia.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cmvg2jw29pgvo?at_medium=RSS&at_campaign=rss) · [Euronews (português)](https://pt.euronews.com/2026/12/01/openai-e-anthropic-defendem-limites-de-seguranca-para-ia-superinteligente) · [Tecnoblog (2)](https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/)  
 
-**6. Entenda por que a eurodeputada franco-palestina Rima Hassan foi condenada à prisão por apologia ao terrorismo**  
-notícia `60` · mundo · Mundo · 2 veículos · RFI Brasil  
-A Justiça francesa condenou nesta segunda-feira (30) a eurodeputada da esquerda radical Rima Hassan, de 34 anos, a seis meses de prisão com sursis por apologia ao terrorismo. A política franco-palestina foi considerada culpada por ter publicado na rede social   
-*Por que entrou:* 2 veículos cobrindo; fonte RFI Brasil; ainda fresca  
-*Sinais:* corroboração ██████···· · recência █████····· · calor █████·····  
-[Ler na fonte](https://www.rfi.fr/br/fran%C3%A7a/20261130-entenda-por-que-a-eurodeputada-franco-palestina-rima-hassan-foi-condenada-%C3%A0-pris%C3%A3o-por-apologia-ao-terrorismo)  
-Cobertura: [RFI Brasil](https://www.rfi.fr/br/fran%C3%A7a/20261130-entenda-por-que-a-eurodeputada-franco-palestina-rima-hassan-foi-condenada-%C3%A0-pris%C3%A3o-por-apologia-ao-terrorismo) · [Euronews (português)](https://pt.euronews.com/2026/11/30/eurodeputada-francesa-rima-hassan-condenada-a-seis-meses-de-pena-suspensa-por-glorificacao)  
+**6. França tem quarta mobilização sindical do semestre, com adesão menor que em atos anteriores**  
+notícia `58` · mundo · Mundo · 1 veículo · RFI Brasil  
+Com menor adesão do que nos atos anteriores, a quarta mobilização sindical do semestre na França levou às ruas nesta terça-feira (1º) servidores públicos, estudantes do ensino médio e universitários que reivindicam melhores salários. Os organizadores estimaram  
+*Por que entrou:* ainda fresca; fonte RFI Brasil; só RFI Brasil publicou  
+*Sinais:* corroboração ████······ · recência ████████·· · calor ████······  
+[Ler na fonte](https://www.rfi.fr/br/fran%C3%A7a/20261201-fran%C3%A7a-tem-quarta-mobiliza%C3%A7%C3%A3o-sindical-do-semestre-com-ades%C3%A3o-menor-que-em-atos-anteriores)  
 
 ## Reserva (não entrou hoje)
 
-- `86` Fachin diz que plenário do STF definirá futuro da relatoria do Master e prevê decisão ainda est — *cota de politica cheia*
-- `86` Primeira Turma do STF mantém suspensão de passaporte de Flávio Bolsonaro — *cota de politica cheia*
-- `84` Lotofácil 3842: sete apostas de MT acertam 14 números e ganham R$ 1,6 mil — *ficou fora do corte*
-- `84` Kim Jong-un embarca para China com trem blindado em rara viagem internacional; veja como é — *ficou fora do corte*
-- `83` Calendário BPC/Loas dezembro 2026: veja datas de pagamento — *ficou fora do corte*
-- `83` Vaga no STF está aberta há mais de 400 dias, e Senado ainda aguarda indicação de Lula — *ficou fora do corte*
-- `82` Helicóptero do Samu cai no norte do Paraná, e três pessoas são levadas a hospitais — *ficou fora do corte*
-- `82` Dólar fecha em alta de 1%, a R$ 5,57, com avanço no exterior e Caged fraco; Bolsa sobe — *ficou fora do corte*
+- `88` Schumer é reeleito líder dos democratas no Senado dos EUA apesar de pressão por renovação — *ficou fora do corte*
+- `88` PL das big techs deve ir à votação nesta quarta para ampliar poderes para Cade punir empresas — *ficou fora do corte*
+- `88` ONU diz que Israel cometeu crimes de guerra no Líbano; governo contesta — *ficou fora do corte*
+- `87` Ex-primeira-dama do Paraguai, esposa de Santiago Peña, é presa por suspeita de lavagem de dinhe — *ficou fora do corte*
+- `86` Turquia vai se livrar de armas russas para receber F-35, diz Trump — *ficou fora do corte*
+- `86` Fifa vende 450 mil ingressos para Copa feminina de 2027 em três horas e meia — *ficou fora do corte*
+- `85` Jensen Huang diz ao Congresso dos EUA que não sabia que Alice Huang era espiã chinesa — *ficou fora do corte*
+- `85` EDP desiste do leilão de baterias por falta de definição de regra do custeio — *ficou fora do corte*
 
 ## Fontes que não responderam
 
