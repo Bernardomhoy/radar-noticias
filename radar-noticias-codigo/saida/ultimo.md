@@ -1,73 +1,75 @@
-# Radar de Notícias — 2026-12-01
-*Fechado às 20:03 (horário de Brasília) · 1117 matérias lidas · 701 pautas identificadas · 18 fontes ativas*
+# Radar de Notícias — 2026-12-02
+*Fechado às 15:09 (horário de Brasília) · 1145 matérias lidas · 708 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Michael Caine deixa duas filhas e tinha mais de 5 mil fotos dos três netos: Conheça a família do ator**  
-notícia `93` · cultura · Brasil · 6 veículos · Folha de S.Paulo  
-O ator Michael Caine, que morreu aos 93 anos nesta terça-feira (1º) , deixou duas filhas: uma de seu primeiro casamento com a atriz Patricia Haines, e outra com Shakira Caine. Ele teve três netos. Leia mais (12/01/2026 - 19h23)  
-*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-> ⚠️ Pauta com vítimas: tom sóbrio, sem trilha animada e sem close em dor alheia.  
-[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/michael-caine-deixa-duas-filhas-e-tinha-mais-de-5-mil-fotos-dos-tres-netos-conheca-a-familia-do-ator.shtml)  
-Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/michael-caine-deixa-duas-filhas-e-tinha-mais-de-5-mil-fotos-dos-tres-netos-conheca-a-familia-do-ator.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm4gnexwv2p9o?at_medium=RSS&at_campaign=rss) · [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/01/michael-caine-vencedor-de-dois-oscars-e-icone-do-cinema-britanico-morre-aos-93-anos.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/pop/cinema/alfred-guerra-e-oscars-quem-foi-o-ator-britanico-michael-caine/) · [Euronews (português)](https://pt.euronews.com/2026/12/01/reino-unido-morre-aos-93-anos-o-actor-michael-caine) · [Canaltech](https://canaltech.com.br/entretenimento/morre-michael-caine-da-trilogia-do-batman-aos-93-anos-relembre-trabalhos/)  
+**1. PIB em queda mostra perda de fôlego da economia, e pressão por ajuste fiscal aumenta**  
+notícia `95` · economia · Brasil · 5 veículos · Folha de S.Paulo  
+A queda de 0,4% do PIB (Produto Interno Bruto) no terceiro trimestre reforça os sinais de perda de fôlego da economia brasileira e indica um esgotamento do modelo de crescimento baseado em estímulos do governo, afirmam economistas. Leia mais (12/02/2026 - 14h5  
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-em-queda-mostra-perda-de-folego-da-economia-e-pressao-por-ajuste-fiscal-aumenta.shtml)  
+Cobertura: [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-em-queda-mostra-perda-de-folego-da-economia-e-pressao-por-ajuste-fiscal-aumenta.shtml) · [g1](https://g1.globo.com/economia/noticia/2026/12/02/pib-economistas.ghtml) · [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/02/juros-futuros-iniciam-sessao-em-queda-apos-dados-mais-fracos-do-pib-do-3o-tri.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-altos-pressionaram-queda-do-pib-no-3o-tri-dizem-economistas/)  
 
-**2. Votação no Senado de nome para o STF neste ano ainda é possível, mas falta indicativo de Lula, diz presidente da CCJ**  
-notícia `92` · politica · Brasil · 8 veículos · Folha de S.Paulo  
-O presidente da CCJ (Comissão de Constituição e Justiça) do Senado , Otto Alencar (PSD-BA), afirma que ainda há tempo hábil em 2026 para que o Senado delibere sobre próxima indicação ao STF (Supremo Tribunal Federal), mas que ainda não houve indicativo do pres  
-*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml)  
-Cobertura: [Folha de S.Paulo (16)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml) · [g1 (12)](https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml) · [Valor Econômico (2)](https://valor.globo.com/politica/noticia/2026/12/01/motta-elogia-alckmin-na-segurana-pblica-e-diz-que-prioridade-combate-a-faces-criminosas.ghtml) · [Agência Brasil (EBC) (4)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/politica/tcu-aponta-falhas-na-coordenacao-da-politica-de-seguranca-publica/)  
+**2. PIB do Brasil foi fraco no trimestre e está fraco faz uns 40 anos**  
+notícia `95` · economia · Brasil · 7 veículos · Folha de S.Paulo  
+O PIB (Produto Interno Bruto) do Brasil começou a balançar em 2025 . Caiu, enfim, no terceiro trimestre de 2026 , por causa de taxas de juros altas, mas não apenas. Crescia em parte com anabolizantes, mais gasto e crédito públicos, o que não tem como durar mui  
+*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pib-do-brasil-foi-fraco-no-trimestre-e-esta-fraco-faz-uns-40-anos.shtml)  
+Cobertura: [Folha de S.Paulo (19)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pib-do-brasil-foi-fraco-no-trimestre-e-esta-fraco-faz-uns-40-anos.shtml) · [g1 (11)](https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/02/resumao-diario-2254-pib-do-brasil-cai-04percent-no-3o-trimestre-o-testamento-de-warren-buffett-lutador-que-espancou-vizinhas-no-rj-e-denunciado-por-2-tentativas-de-feminicidio-nova-frente-fria-e-mais.ghtml) · [Valor Econômico (6)](https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/warren-buffett-nao-entendia-tecnologia-e-manteve-visao-cautelosa-sobre-ia/) · [Euronews (português)](https://pt.euronews.com/2026/12/02/brasil-regista-primeira-contracao-trimestral-desde-2021-pib-cai-04)  
 
-**3. Bradesco corrige informação de currículo de Trabuco e confirma que banqueiro é formado em História, não em Filosofia**  
-notícia `91` · economia · Brasil · 6 veículos · g1  
-O futuro Ministro da Fazenda do Brasil, Luiz Carlos Trabuco, participa do almoço anual da Confederação Brasileira de Bancos (Febraban) para executivos do setor bancário em São Paulo, Brasil, em 1º de dezembro de 2026 REUTERS/Jean Carniel O Bradesco corrigiu um  
-*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/01/bradesco-corrige-informacao-de-curriculo-de-trabuco.ghtml)  
-Cobertura: [g1 (6)](https://g1.globo.com/politica/noticia/2026/12/01/bradesco-corrige-informacao-de-curriculo-de-trabuco.ghtml) · [Folha de S.Paulo (16)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml) · [Valor Econômico (8)](https://valor.globo.com/empresas/noticia/2026/12/01/para-gustavo-pimenta-presidente-da-vale-trabuco-e-bom-nome-para-o-brasil.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais) · [InfoMoney](https://www.infomoney.com.br/mercados/taxas-sobem-em-correcao-apos-efeito-trabuco-puxadas-por-treasuries-e-petroleo/) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/pt-tenta-se-aproximar-de-luiz-trabuco-apos-criticas/)  
+**3. Spotify Wrapped 2026: como fazer sua retrospectiva de músicas mais ouvidas**  
+notícia `92` · tecnologia · Brasil · 8 veículos · g1  
+Retrospectiva anual do Spotify Divulgação/Spotify O Spotify liberou nesta quarta-feira (2) sua tradicional retrospectiva musical, que reúne os artistas, as músicas e os gêneros mais ouvidos por cada usuário ao longo do ano. Para acessar, é preciso ter a versão  
+*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+[Ler na fonte](https://g1.globo.com/tecnologia/noticia/2026/12/02/como-fazer-retrospectiva-spotify-2026.ghtml)  
+Cobertura: [g1 (2)](https://g1.globo.com/tecnologia/noticia/2026/12/02/como-fazer-retrospectiva-spotify-2026.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/spotify-lanca-retrospectiva-e-coroa-bad-bunny-pela-quinta-vez-como-artista-mais-ouvido.shtml) · [Valor Econômico (2)](https://valor.globo.com/inovacao/noticia/2026/12/02/retrospectiva-spotify-2026-saiba-como-ver-o-seu-wrapped.ghtml) · [InfoMoney](https://www.infomoney.com.br/consumo/spotify-wrapped-2026-como-acessar-quais-novidades/) · [CNN Brasil](https://www.cnnbrasil.com.br/pop/musica/spotify-wrapped-app-divulga-lista-de-musicas-e-artistas-mais-ouvidos/) · [Euronews (português)](https://pt.euronews.com/2026/12/02/bad-bunny-lidera-spotify-wrapped-2026-como-artista-mais-ouvido-mundial-pela-quinta-vez)  
 
-**4. Bolsa recua 2% com pressão de bancos e incertezas do governo Lula; dólar fecha em alta, a R$ 5,59**  
-notícia `91` · economia · Brasil · 5 veículos · Folha de S.Paulo  
-A Bolsa recuou 2% nesta terça-feira (1º), em meio à incerteza dos investidores sobre a composição da futura equipe econômica de Luiz Carlos Trabuco , indicado para o Ministério da Fazenda , à realização de lucros e à alta dos juros futuros. Leia mais (12/01/20  
+**4. Ídolo do São Paulo, ex-atacante Palhinha morre em acidente de carro, aos 58 anos**  
+notícia `92` · cotidiano · Brasil · 5 veículos · Folha de S.Paulo  
+O ex-atacante Palhinha, ídolo do São Paulo nos anos 1990, morreu nesta quarta-feira (2), aos 58 anos, em um acidente de carro na Rodovia SP 333 em Guarantã, no interior paulista. Leia mais (12/02/2026 - 14h57)  
 *Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml)  
-Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml) · [g1 (2)](https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas) · [Valor Econômico](https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml) · [Poder360](https://www.poder360.com.br/poder-economia/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/)  
+> ⚠️ Pauta com vítimas: tom sóbrio, sem trilha animada e sem close em dor alheia.  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/idolo-do-sao-paulo-ex-atacante-palhinha-morre-em-acidente-de-carro-aos-58-anos.shtml)  
+Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/idolo-do-sao-paulo-ex-atacante-palhinha-morre-em-acidente-de-carro-aos-58-anos.shtml) · [g1 (2)](https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/02/motorista-morre-em-acidente-na-sp-333-em-guaranta.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/morre-palhinha-idolo-do-sao-paulo-em-acidente-de-carro-aos-58-anos/) · [ge (Globo Esporte) (2)](https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/02/palhinha-participou-de-evento-de-clube-da-serie-a3-de-sp-um-dia-antes-de-morrer.ghtml) · [Exame](https://exame.com/esporte/bicampeao-mundial-pelo-sao-paulo-palhinha-morre-em-acidente-de-carro/)  
 
-**5. As supostas fragilidades na tecnologia de criptografia que a Anthropic diz ter descoberto - e o que isso diz sobre o futuro da segurança digital**  
-notícia `90` · tecnologia · Brasil · 8 veículos · g1  
-Logotipo da Anthropic. Dado Ruvic/Reuters A Anthropic disse que um de seus modelos de inteligência artificial (IA) mais recentes encontrou possíveis falhas em algumas das tecnologias de criptografia mais sofisticadas do mundo. A empresa afirmou que a descobert  
-*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/as-supostas-fragilidades-na-tecnologia-de-criptografia-que-a-anthropic-diz-ter-descoberto-e-o-que-isso-diz-sobre-o-futuro-da-seguranca-digital.ghtml)  
-Cobertura: [g1](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/as-supostas-fragilidades-na-tecnologia-de-criptografia-que-a-anthropic-diz-ter-descoberto-e-o-que-isso-diz-sobre-o-futuro-da-seguranca-digital.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-descobre-metodo-teorico-para-resolver-calculos-complexos-usados-em-criptografia.shtml) · [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/01/reino-unido-encontra-mais-de-13-mil-falhas-digitais-com-ajuda-de-ia.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cmvg2jw29pgvo?at_medium=RSS&at_campaign=rss) · [Euronews (português)](https://pt.euronews.com/2026/12/01/openai-e-anthropic-defendem-limites-de-seguranca-para-ia-superinteligente) · [Tecnoblog (2)](https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/)  
+**5. Celular de chefe de milícia tinha imagens de arsenal e conversas com vereador preso em Nova Iguaçu, diz MP**  
+notícia `92` · cotidiano · Brasil · 4 veículos · g1  
+Vereador mais votado de Nova Iguçu, no RJ, é preso por suspeita de ligação com a milícia O Ministério Público do Rio de Janeiro (MPRJ) encontrou imagens do arsenal de uma milícia que atua em Nova Iguaçu, na Baixada Fluminense, no celular de um homem apontado c  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração █████████· · recência ██████████ · calor █████████·  
+> ⚠️ Há investigação em curso: fale "suspeito de", "segundo a polícia" — nunca afirme culpa.  
+[Ler na fonte](https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/02/celular-de-chefe-de-milicia-investigacoes-mp.ghtml)  
+Cobertura: [g1](https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/02/celular-de-chefe-de-milicia-investigacoes-mp.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/vereador-de-nova-iguacu-rj-e-preso-sob-suspeita-de-usar-mandato-para-favorecer-milicia.shtml) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/vereador-de-nova-iguau-preso-sob-suspeita-de-usar-mandato-para-favorecer-milcia.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/nacional/sudeste/rj/vereador-mais-votado-de-nova-iguacu-rj-e-preso-em-acao-contra-miliciais/)  
 
-**6. França tem quarta mobilização sindical do semestre, com adesão menor que em atos anteriores**  
-notícia `58` · mundo · Mundo · 1 veículo · RFI Brasil  
-Com menor adesão do que nos atos anteriores, a quarta mobilização sindical do semestre na França levou às ruas nesta terça-feira (1º) servidores públicos, estudantes do ensino médio e universitários que reivindicam melhores salários. Os organizadores estimaram  
-*Por que entrou:* ainda fresca; fonte RFI Brasil; só RFI Brasil publicou  
-*Sinais:* corroboração ████······ · recência ████████·· · calor ████······  
-[Ler na fonte](https://www.rfi.fr/br/fran%C3%A7a/20261201-fran%C3%A7a-tem-quarta-mobiliza%C3%A7%C3%A3o-sindical-do-semestre-com-ades%C3%A3o-menor-que-em-atos-anteriores)  
+**6. Notícias do dia | 2 de dezembro 2026 - Noite**  
+notícia `63` · mundo · Mundo · 1 veículo · Euronews (português)  
+Fique a par das notícias mais importantes de toda a Europa e não só, a 2 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.  
+*Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
+*Sinais:* corroboração ████······ · recência █████████· · calor █████·····  
+[Ler na fonte](https://pt.euronews.com/video/2026/12/02/noticias-do-dia-2-de-dezembro-2026-noite)  
+Cobertura: [Euronews (português) (2)](https://pt.euronews.com/video/2026/12/02/noticias-do-dia-2-de-dezembro-2026-noite)  
 
 ## Reserva (não entrou hoje)
 
-- `88` Schumer é reeleito líder dos democratas no Senado dos EUA apesar de pressão por renovação — *ficou fora do corte*
-- `88` PL das big techs deve ir à votação nesta quarta para ampliar poderes para Cade punir empresas — *ficou fora do corte*
-- `88` ONU diz que Israel cometeu crimes de guerra no Líbano; governo contesta — *ficou fora do corte*
-- `87` Ex-primeira-dama do Paraguai, esposa de Santiago Peña, é presa por suspeita de lavagem de dinhe — *ficou fora do corte*
-- `86` Turquia vai se livrar de armas russas para receber F-35, diz Trump — *ficou fora do corte*
-- `86` Fifa vende 450 mil ingressos para Copa feminina de 2027 em três horas e meia — *ficou fora do corte*
-- `85` Jensen Huang diz ao Congresso dos EUA que não sabia que Alice Huang era espiã chinesa — *ficou fora do corte*
-- `85` EDP desiste do leilão de baterias por falta de definição de regra do custeio — *ficou fora do corte*
+- `90` Senado dos EUA aprova de forma unânime projeto de lei para liberar mais arquivos do caso Epstei — *ficou fora do corte*
+- `89` Mulheres voltam a ganhar força para indicação de Lula ao STF depois de adiamento de escolha — *ficou fora do corte*
+- `88` Trabuco e Durigan se reúnem em Brasília, em meio à transição na Fazenda e discussão de novo aju — *ficou fora do corte*
+- `88` Tombo no PIB: desaceleração do setor de serviços foi principal surpresa negativa, diz secretari — *ficou fora do corte*
+- `88` Operação contra fraude tributária identifica R$ 28,8 milhões em débitos compensados irregularme — *ficou fora do corte*
+- `88` Governo oferece dois ministérios a cada partido do Centrão em busca de apoio para Lula no Congr — *ficou fora do corte*
+- `87` Ex-primeira-dama do Paraguai, esposa de Santiago Peña, é acusada de enriquecimento ilícito e la — *ficou fora do corte*
+- `86` Durigan diz que Trabuco vai participar de decisões sobre PEC com medidas de ajuste — *ficou fora do corte*
 
 ## Fontes que não responderam
 
-- UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
 - Estadão: `HTTP 404`
+- UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
 - CNN Brasil Internacional: `HTTP 404`
 - Nexo Jornal: `HTTP 404`
 
