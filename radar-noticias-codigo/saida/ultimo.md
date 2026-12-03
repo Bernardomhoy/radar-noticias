@@ -1,75 +1,74 @@
-# Radar de Notícias — 2026-12-02
-*Fechado às 15:09 (horário de Brasília) · 1145 matérias lidas · 708 pautas identificadas · 18 fontes ativas*
+# Radar de Notícias — 2026-12-03
+*Fechado às 16:55 (horário de Brasília) · 1199 matérias lidas · 762 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. PIB em queda mostra perda de fôlego da economia, e pressão por ajuste fiscal aumenta**  
-notícia `95` · economia · Brasil · 5 veículos · Folha de S.Paulo  
-A queda de 0,4% do PIB (Produto Interno Bruto) no terceiro trimestre reforça os sinais de perda de fôlego da economia brasileira e indica um esgotamento do modelo de crescimento baseado em estímulos do governo, afirmam economistas. Leia mais (12/02/2026 - 14h5  
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-em-queda-mostra-perda-de-folego-da-economia-e-pressao-por-ajuste-fiscal-aumenta.shtml)  
-Cobertura: [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-em-queda-mostra-perda-de-folego-da-economia-e-pressao-por-ajuste-fiscal-aumenta.shtml) · [g1](https://g1.globo.com/economia/noticia/2026/12/02/pib-economistas.ghtml) · [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/02/juros-futuros-iniciam-sessao-em-queda-apos-dados-mais-fracos-do-pib-do-3o-tri.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-altos-pressionaram-queda-do-pib-no-3o-tri-dizem-economistas/)  
-
-**2. PIB do Brasil foi fraco no trimestre e está fraco faz uns 40 anos**  
-notícia `95` · economia · Brasil · 7 veículos · Folha de S.Paulo  
-O PIB (Produto Interno Bruto) do Brasil começou a balançar em 2025 . Caiu, enfim, no terceiro trimestre de 2026 , por causa de taxas de juros altas, mas não apenas. Crescia em parte com anabolizantes, mais gasto e crédito públicos, o que não tem como durar mui  
-*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pib-do-brasil-foi-fraco-no-trimestre-e-esta-fraco-faz-uns-40-anos.shtml)  
-Cobertura: [Folha de S.Paulo (19)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pib-do-brasil-foi-fraco-no-trimestre-e-esta-fraco-faz-uns-40-anos.shtml) · [g1 (11)](https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/02/resumao-diario-2254-pib-do-brasil-cai-04percent-no-3o-trimestre-o-testamento-de-warren-buffett-lutador-que-espancou-vizinhas-no-rj-e-denunciado-por-2-tentativas-de-feminicidio-nova-frente-fria-e-mais.ghtml) · [Valor Econômico (6)](https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/warren-buffett-nao-entendia-tecnologia-e-manteve-visao-cautelosa-sobre-ia/) · [Euronews (português)](https://pt.euronews.com/2026/12/02/brasil-regista-primeira-contracao-trimestral-desde-2021-pib-cai-04)  
-
-**3. Spotify Wrapped 2026: como fazer sua retrospectiva de músicas mais ouvidas**  
-notícia `92` · tecnologia · Brasil · 8 veículos · g1  
-Retrospectiva anual do Spotify Divulgação/Spotify O Spotify liberou nesta quarta-feira (2) sua tradicional retrospectiva musical, que reúne os artistas, as músicas e os gêneros mais ouvidos por cada usuário ao longo do ano. Para acessar, é preciso ter a versão  
-*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**1. Ao Senado dos EUA, CEO da Nvidia diz que ele e Alice Huang não estavam apaixonados**  
+notícia `93` · politica · Brasil · 6 veículos · g1  
+CEO da Nvidia Jensen Huang depõe no Senado dos EUA em 3 de dezembro de 2026. Kevin Lamarque/Reuters K O CEO da Nvidia, Jensen Huang, afirmou nesta quinta-feira (3), em depoimento ao Senado dos Estados Unidos, que ele e Alice Huang - com quem teve um caso extra  
+*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://g1.globo.com/tecnologia/noticia/2026/12/02/como-fazer-retrospectiva-spotify-2026.ghtml)  
-Cobertura: [g1 (2)](https://g1.globo.com/tecnologia/noticia/2026/12/02/como-fazer-retrospectiva-spotify-2026.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/spotify-lanca-retrospectiva-e-coroa-bad-bunny-pela-quinta-vez-como-artista-mais-ouvido.shtml) · [Valor Econômico (2)](https://valor.globo.com/inovacao/noticia/2026/12/02/retrospectiva-spotify-2026-saiba-como-ver-o-seu-wrapped.ghtml) · [InfoMoney](https://www.infomoney.com.br/consumo/spotify-wrapped-2026-como-acessar-quais-novidades/) · [CNN Brasil](https://www.cnnbrasil.com.br/pop/musica/spotify-wrapped-app-divulga-lista-de-musicas-e-artistas-mais-ouvidos/) · [Euronews (português)](https://pt.euronews.com/2026/12/02/bad-bunny-lidera-spotify-wrapped-2026-como-artista-mais-ouvido-mundial-pela-quinta-vez)  
+[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/03/depoimento-jensen-huang-ceo-nvidia-senado-eua.ghtml)  
+Cobertura: [g1 (7)](https://g1.globo.com/mundo/noticia/2026/12/03/depoimento-jensen-huang-ceo-nvidia-senado-eua.ghtml) · [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/03/senadores-dos-eua-pressionam-ceo-da-nvidia-sobre-caso-com-suposta-espia-chinesa-e-citam-seguranca-nacional.ghtml) · [RFI Brasil](https://www.rfi.fr/br/am%C3%A9ricas/20261203-chips-da-nvidia-s%C3%A3o-contrabandeados-para-fora-dos-eua-admite-ceo-durante-audi%C3%AAncia-no-senado) · [CNN Brasil (11)](https://www.cnnbrasil.com.br/economia/money/tecnologia/ceo-da-nvidia-diz-que-soube-de-desvios-de-chips-pela-megaspeed-em-2025/) · [Euronews (português)](https://pt.euronews.com/2026/12/03/estados-unidos-ceo-da-nvidia-admite-contrabando-de-chips-em-audicao-no-senado) · [TecMundo (3)](https://www.estadao.com.br/tecmundo/big-techs/colocou-a-seguranca-nacional-em-risco-congressistas-dos-eua-criticam-jensen-huang-em-sabatina/)  
 
-**4. Ídolo do São Paulo, ex-atacante Palhinha morre em acidente de carro, aos 58 anos**  
-notícia `92` · cotidiano · Brasil · 5 veículos · Folha de S.Paulo  
-O ex-atacante Palhinha, ídolo do São Paulo nos anos 1990, morreu nesta quarta-feira (2), aos 58 anos, em um acidente de carro na Rodovia SP 333 em Guarantã, no interior paulista. Leia mais (12/02/2026 - 14h57)  
+**2. Fachin diz que novos relatórios devem ser feitos por equipe técnica da PF**  
+notícia `92` · politica · Brasil · 5 veículos · Folha de S.Paulo  
+A decisão do presidente do STF (Supremo Tribunal Federal), Edson Fachin , de determinar à Polícia Federal a produção de relatórios complementares sobre suspeitas envolvendo ministros da corte buscou blindar os investigadores de possíveis interferências do dire  
 *Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-> ⚠️ Pauta com vítimas: tom sóbrio, sem trilha animada e sem close em dor alheia.  
-[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/idolo-do-sao-paulo-ex-atacante-palhinha-morre-em-acidente-de-carro-aos-58-anos.shtml)  
-Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/idolo-do-sao-paulo-ex-atacante-palhinha-morre-em-acidente-de-carro-aos-58-anos.shtml) · [g1 (2)](https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/02/motorista-morre-em-acidente-na-sp-333-em-guaranta.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/morre-palhinha-idolo-do-sao-paulo-em-acidente-de-carro-aos-58-anos/) · [ge (Globo Esporte) (2)](https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/02/palhinha-participou-de-evento-de-clube-da-serie-a3-de-sp-um-dia-antes-de-morrer.ghtml) · [Exame](https://exame.com/esporte/bicampeao-mundial-pelo-sao-paulo-palhinha-morre-em-acidente-de-carro/)  
-
-**5. Celular de chefe de milícia tinha imagens de arsenal e conversas com vereador preso em Nova Iguaçu, diz MP**  
-notícia `92` · cotidiano · Brasil · 4 veículos · g1  
-Vereador mais votado de Nova Iguçu, no RJ, é preso por suspeita de ligação com a milícia O Ministério Público do Rio de Janeiro (MPRJ) encontrou imagens do arsenal de uma milícia que atua em Nova Iguaçu, na Baixada Fluminense, no celular de um homem apontado c  
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração █████████· · recência ██████████ · calor █████████·  
 > ⚠️ Há investigação em curso: fale "suspeito de", "segundo a polícia" — nunca afirme culpa.  
-[Ler na fonte](https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/02/celular-de-chefe-de-milicia-investigacoes-mp.ghtml)  
-Cobertura: [g1](https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/02/celular-de-chefe-de-milicia-investigacoes-mp.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/vereador-de-nova-iguacu-rj-e-preso-sob-suspeita-de-usar-mandato-para-favorecer-milicia.shtml) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/vereador-de-nova-iguau-preso-sob-suspeita-de-usar-mandato-para-favorecer-milcia.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/nacional/sudeste/rj/vereador-mais-votado-de-nova-iguacu-rj-e-preso-em-acao-contra-miliciais/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-novos-relatorios-devem-ser-feitos-por-equipe-tecnica-da-pf.shtml)  
+Cobertura: [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-novos-relatorios-devem-ser-feitos-por-equipe-tecnica-da-pf.shtml) · [g1 (2)](https://g1.globo.com/politica/noticia/2026/12/03/caso-master-fachin-manda-pf-complementar-relatorios-sobre-ministros-do-stf-e-reforca-dever-de-comunicar-indicios-de-crimes.ghtml) · [Valor Econômico (2)](https://valor.globo.com/politica/noticia/2026/12/03/fachin-manda-pf-complementar-relatrios-sobre-ministros-do-stf-citados-no-caso-master.ghtml) · [Poder360](https://www.poder360.com.br/poder-justica/fachin-da-10-dias-para-pf-ampliar-relatorios-sobre-ministros-do-stf/) · [Exame](https://exame.com/brasil/fachin-da-10-dias-para-pf-aprofundar-analise-de-mencoes-a-ministros-do-stf-no-caso-master/)  
 
-**6. Notícias do dia | 2 de dezembro 2026 - Noite**  
-notícia `63` · mundo · Mundo · 1 veículo · Euronews (português)  
-Fique a par das notícias mais importantes de toda a Europa e não só, a 2 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.  
-*Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
-*Sinais:* corroboração ████······ · recência █████████· · calor █████·····  
-[Ler na fonte](https://pt.euronews.com/video/2026/12/02/noticias-do-dia-2-de-dezembro-2026-noite)  
-Cobertura: [Euronews (português) (2)](https://pt.euronews.com/video/2026/12/02/noticias-do-dia-2-de-dezembro-2026-noite)  
+**3. Advogado da Nvidia diz que amante de Huang pediu emprego na empresa e expõe contradições**  
+notícia `90` · mundo · Brasil · 7 veículos · Folha de S.Paulo  
+O depoimento do principal advogado da Nvidia , Tim Teter, a parlamentares dos EUA nesta quarta-feira (2) expôs contradições em relação ao que foi dito pelo CEO da empresa, Jensen Huang, um dia antes . A principal delas é a revelação de que Alice Huang , com qu  
+*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/advogado-de-nvidia-diz-que-amante-de-huang-pediu-emprego-na-empresa-e-expoe-contradicoes.shtml)  
+Cobertura: [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/advogado-de-nvidia-diz-que-amante-de-huang-pediu-emprego-na-empresa-e-expoe-contradicoes.shtml) · [g1 (2)](https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml) · [RFI Brasil](https://www.rfi.fr/br/mundo/20261202-eua-denunciam-teste-de-arma-espacial-chinesa-pequim-rejeita-acusa%C3%A7%C3%A3o) · [CNN Brasil (4)](https://www.cnnbrasil.com.br/economia/money/tecnologia/huang-nvidia-usara-tecnologia-para-rastrear-destino-final-de-seus-chips/) · [Poder360](https://www.poder360.com.br/poder-tech/huang-admite-limitacao-no-rastreamento-de-chips-da-nvidia/) · [TecMundo](https://www.estadao.com.br/tecmundo/inteligencia-artificial/empresas-chinesas-trocam-nvidia-por-chips-locais-de-ia-apos-restricoes/)  
+
+**4. Globo pede que Cade investigue compra do Campeonato Brasileiro pela CazéTV**  
+notícia `88` · esporte · Brasil · 4 veículos · Folha de S.Paulo  
+A Globo enviou um ofício ao Cade (Conselho de Administrativo de Defesa Econômica) nesta quinta (3) em que pede que o órgão faça uma apuração rigorosa da relação entre a Futebol Forte União (FFU), LiveMode, CazéTV e YouTube . Leia mais (12/03/2026 - 16h42)  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração █████████· · recência ██████████ · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-pede-que-cade-investigue-compra-do-campeonato-brasileiro-pela-cazetv.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-pede-que-cade-investigue-compra-do-campeonato-brasileiro-pela-cazetv.shtml) · [g1](https://g1.globo.com/carros/noticia/2026/12/03/bmw-group-2029.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss) · [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/03/bmw-apresenta-novo-modelo-no-brasil-e-investe-em-motocicletas.ghtml)  
+
+**5. Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil com versão grátis**  
+notícia `86` · tecnologia · Brasil · 4 veículos · g1  
+Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil Divulgação/Meta A Meta anunciou nesta quinta-feira (3) a chegada do Muse ao Brasil. O agente de inteligência artificial (IA) pode executar tarefas em nome do usuário, como en  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração █████████· · recência █████████· · calor ███████···  
+[Ler na fonte](https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml)  
+Cobertura: [g1 (2)](https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml) · [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/03/muse-chega-ao-brasil-em-meio-a-corrida-das-big-techs-por-agentes-de-ia.ghtml) · [TecMundo (4)](https://www.estadao.com.br/tecmundo/produto-e-review/como-usar-o-meta-muse-no-brasil/) · [Canaltech (2)](https://canaltech.com.br/inteligencia-artificial/muse-chega-ao-brasil-testamos-o-agente-pessoal-de-ia-da-meta/)  
+
+**6. Alemanha fornecerá mísseis de defesa aérea à Ucrânia e pede que aliados sigam seu exemplo**  
+notícia `80` · politica · Mundo · 2 veículos · RFI Brasil  
+Berlim fornecerá mísseis de defesa aérea de médio alcance à Ucrânia a partir de seus próprios estoques, anunciou o ministro da Defesa alemão nesta quinta-feira (3), um dia após um ataque russo com drones em Kiev que danificou a embaixada da Alemanha.  
+*Por que entrou:* publicada nas últimas horas; 2 veículos cobrindo; fonte RFI Brasil  
+*Sinais:* corroboração ██████···· · recência ██████████ · calor ████████··  
+[Ler na fonte](https://www.rfi.fr/br/europa/20261203-alemanha-fornecer%C3%A1-m%C3%ADsseis-de-defesa-a%C3%A9rea-%C3%A0-ucr%C3%A2nia-e-pede-que-aliados-sigam-seu-exemplo)  
+Cobertura: [RFI Brasil](https://www.rfi.fr/br/europa/20261203-alemanha-fornecer%C3%A1-m%C3%ADsseis-de-defesa-a%C3%A9rea-%C3%A0-ucr%C3%A2nia-e-pede-que-aliados-sigam-seu-exemplo) · [Euronews (português)](https://pt.euronews.com/2026/12/03/alemanha-quer-garantir-apoio-duradouro-da-ue-a-ucrania-mas-enfrenta-resistencia)  
 
 ## Reserva (não entrou hoje)
 
-- `90` Senado dos EUA aprova de forma unânime projeto de lei para liberar mais arquivos do caso Epstei — *ficou fora do corte*
-- `89` Mulheres voltam a ganhar força para indicação de Lula ao STF depois de adiamento de escolha — *ficou fora do corte*
-- `88` Trabuco e Durigan se reúnem em Brasília, em meio à transição na Fazenda e discussão de novo aju — *ficou fora do corte*
-- `88` Tombo no PIB: desaceleração do setor de serviços foi principal surpresa negativa, diz secretari — *ficou fora do corte*
-- `88` Operação contra fraude tributária identifica R$ 28,8 milhões em débitos compensados irregularme — *ficou fora do corte*
-- `88` Governo oferece dois ministérios a cada partido do Centrão em busca de apoio para Lula no Congr — *ficou fora do corte*
-- `87` Ex-primeira-dama do Paraguai, esposa de Santiago Peña, é acusada de enriquecimento ilícito e la — *ficou fora do corte*
-- `86` Durigan diz que Trabuco vai participar de decisões sobre PEC com medidas de ajuste — *ficou fora do corte*
+- `91` Lula perde a paciência com pressões para indicar ministro e deixa STF capenga até 2027; veja ví — *cota de politica cheia*
+- `89` Em Cúpula do Mercosul, Brasil deve cobrar de parceiros compromisso com negociações em bloco — *cota de politica cheia*
+- `88` Ministério da Segurança Pública terá PF e PRF; Ministério da Justiça cuidará de políticas sobre — *cota de politica cheia*
+- `88` Direita e ultradireita iniciam negociações para formar novo governo na Espanha — *cota de politica cheia*
+- `87` Leilão Logística: Consórcio da Ipiranga conquista 3 terminais de combustíveis na Ferrovia Norte — *cota de politica cheia*
+- `86` Bolsa Família será antecipado e pago a todos os beneficiários no dia 10 de dezembro — *ficou fora do corte*
+- `86` Pais processam Google para tirar IA Gemini de ferramentas educacionais nos EUA — *ficou fora do corte*
+- `86` Votação de projeto sobre agências reguladoras é adiado após senadores cogitarem extinguir quare — *ficou fora do corte*
 
 ## Fontes que não responderam
 
-- Estadão: `HTTP 404`
 - UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
+- Estadão: `HTTP 404`
 - CNN Brasil Internacional: `HTTP 404`
 - Nexo Jornal: `HTTP 404`
 
