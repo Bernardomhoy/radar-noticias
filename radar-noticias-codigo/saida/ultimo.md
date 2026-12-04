@@ -1,74 +1,73 @@
 # Radar de Notícias — 2026-12-04
-*Fechado às 07:13 (horário de Brasília) · 1202 matérias lidas · 740 pautas identificadas · 18 fontes ativas*
+*Fechado às 16:25 (horário de Brasília) · 1208 matérias lidas · 757 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Incêndio mata cinco funcionários em centro de pesquisa nuclear russo**  
-notícia `95` · ciencia · Brasil · 4 veículos · Folha de S.Paulo  
-Um incêndio matou cinco funcionários do principal centro de pesquisa nuclear da Rússia , na cidade russa de Sarov, informaram os serviços locais de emergência nesta sexta-feira (4). Segundo o centro, o incidente não representa uma ameaça mais ampla. Leia mais   
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; 6 matérias em 1.15h  
-*Sinais:* corroboração █████████· · recência ██████████ · calor ██████████  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/incendio-mata-cinco-funcionarios-em-centro-de-pesquisa-nuclear-russo.shtml)  
-Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/incendio-mata-cinco-funcionarios-em-centro-de-pesquisa-nuclear-russo.shtml) · [g1 (2)](https://g1.globo.com/mundo/noticia/2026/12/04/incidente-em-centro-de-pesquisa-de-armas-nucleares-na-russia-deixa-mortos.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/incendio-em-centro-nuclear-russo-deixa-cinco-mortos-dizem-autoridades/) · [Euronews (português)](https://pt.euronews.com/2026/12/04/russia-5-pessoas-morreram-num-incidente-numa-instalacao-nuclear)  
-
-**2. Suspensa há seis meses, Lei da Dosimetria começa a ser julgada pelo STF**  
-notícia `93` · politica · Brasil · 6 veículos · g1  
-Moraes libera ações sobre lei da dosimetria para julgamento no STF O Supremo Tribunal Federal (STF) começa a julgar, nesta sexta-feira (4), quatro ações que questionam a Lei da Dosimetria. A análise pode abrir caminho para a redução das penas do ex-presidente   
-*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**1. Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco**  
+notícia `94` · mundo · Brasil · 9 veículos · g1  
+Javier Milei fala em cúpula do Mercosul REUTERS A Argentina assumiu nesta sexta-feira (4) a presidência rotativa do Mercosul, até então exercida pelo Uruguai. Na cerimônia de transmissão do cargo, em Montevidéu, o presidente Javier Milei fez um discurso em for  
+*Por que entrou:* 9 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
-> ⚠️ Financeiro: não é recomendação de investimento — diga isso na tela.  
-[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml)  
-Cobertura: [g1](https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml) · [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-comeca-a-julgar-lei-da-dosimetria-entenda-a-possivel-reducao-de-penas-por-golpismo.shtml) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/stf-comeca-a-julgar-lei-que-pode-reduzir-pena-de-bolsonaro.ghtml) · [InfoMoney](https://www.infomoney.com.br/politica/quanto-podem-cair-as-penas-do-8-de-janeiro-stf-julga-lei-da-dosimetria-nesta-sexta/) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-recurso-do-psd-sobre-eleicao-no-rio-nesta-sexta-4/) · [Poder360](https://www.poder360.com.br/poder-justica/stf-comeca-a-julgar-dosimetria-que-pode-beneficiar-455-condenados/)  
+[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml)  
+Cobertura: [g1 (19)](https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml) · [Folha de S.Paulo (8)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/europa-difama-carne-do-mercosul-para-mascarar-sua-baixa-competitividade-diz-lula.shtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras) · [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/em-indireta-a-argentina-lula-diz-que-brasil-pode-fazer-acordos-fora-do-mercosul-e-ameaca-aumentar-controle-alfandegario.ghtml) · [Agência Brasil Internacional](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul) · [RFI Brasil](https://www.rfi.fr/br/am%C3%A9ricas/20261204-lula-acusa-parceiros-de-violar-regras-do-mercosul-e-anuncia-negocia%C3%A7%C3%B5es-bilaterais-do-brasil-al%C3%A9m-do-bloco)  
 
-**3. O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859**  
-notícia `91` · mundo · Brasil · 7 veículos · g1  
-O presidente da Nvidia, Jensen Huang, prestou depoimento no Senado americano nesta quinta-feira (3) em meio a um escândalo que mistura suspeita de espionagem e disputa tecnológica entre Estados Unidos e China. O caso envolve um relacionamento extraconjugal com  
-*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml)  
-Cobertura: [g1 (10)](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml) · [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/trump-sinaliza-que-apoio-a-jensen-huang-ceo-da-nvidia-tem-limites.shtml) · [Valor Econômico (3)](https://valor.globo.com/financas/noticia/2026/12/04/bolsas-da-asia-e-futuros-dos-eua-caem-apos-dia-volatil-com-nvidia-e-bitcoin.ghtml) · [RFI Brasil (2)](https://www.rfi.fr/br/am%C3%A9ricas/20261204-senado-americano-amplia-press%C3%A3o-sobre-governo-trump-e-autoriza-intima%C3%A7%C3%A3o-de-secret%C3%A1rio-do-com%C3%A9rcio) · [Euronews (português) (2)](https://pt.euronews.com/2026/12/04/estados-unidos-nvidia-enfrenta-novo-teste-apos-inquerito-duro-no-senado) · [Tecnoblog](https://tecnoblog.net/noticias/ceo-da-nvidia-admite-que-chips-da-empresa-sao-contrabandeados/)  
+**2. Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%**  
+notícia `93` · mundo · Brasil · 4 veículos · g1  
+A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro de 2026. O resultado é 33% maior que o saldo de US$ 5,76 bilhões registrado no mesmo mês do ano passado. As exportações somaram US$ 35,04 bilhões, com crescimento de 24,4% na co  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; 5 matérias em 0.57h  
+*Sinais:* corroboração █████████· · recência █████████· · calor ██████████  
+[Ler na fonte](https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml)  
+Cobertura: [g1 (2)](https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml) · [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-766-bi-em-novembro-2o-melhor-resultado-para-o-mes.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/macroeconomia/balanca-comercial-tem-superavit-de-us-76-bi-em-novembro-alta-de-33/) · [Poder360](https://www.poder360.com.br/poder-economia/superavit-da-balanca-comercial-sobe-33-e-vai-a-us-766-bi/)  
 
-**4. Câmara aprova regulamentação econômica das big techs sem moderação de conteúdo**  
-notícia `89` · politica · Brasil · 7 veículos · g1  
-A Câmara dos Deputados aprovou nesta quinta-feira (3) o projeto do governo do presidente Luiz Inácio Lula da Silva (PT) para regulamentar economicamente as big techs. A proposta segue para análise pelo Senado. O texto cria um órgão dentro do Conselho Administr  
-*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ████████·· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/03/camara-regulamentacao-economica-das-big-techs.ghtml)  
-Cobertura: [g1 (10)](https://g1.globo.com/politica/noticia/2026/12/03/camara-regulamentacao-economica-das-big-techs.ghtml) · [Folha de S.Paulo (7)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/camara-aprova-projeto-dos-mercados-digitais-para-regular-big-techs.shtml) · [Valor Econômico (3)](https://valor.globo.com/politica/noticia/2026/12/04/camara-aprova-pl-para-regular-concorrencia-de-big-techs.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cwvg2jm2959mo?at_medium=RSS&at_campaign=rss) · [Tecnoblog (2)](https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais/)  
+**3. Leilões de baterias contratam 2,9 GW com investimentos de R$ 20,4 bilhões**  
+notícia `92` · geral · Brasil · 4 veículos · Folha de S.Paulo  
+O segundo leilão de baterias , realizado nesta sexta-feira (4), contratou 824 MW (megawatts) por R$ 10 bilhões. O certame selecionou 24 projetos de 13 empresas, entre elas Alupar e Neoenergia, com investimentos de R$ 5,5 bilhões. Leia mais (12/04/2026 - 14h07)  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; 5 matérias em 1.75h  
+*Sinais:* corroboração █████████· · recência █████████· · calor █████████·  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leilao-de-baterias-contrata-investimentos-de-r-204-bilhoes-no-2o-dia.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leilao-de-baterias-contrata-investimentos-de-r-204-bilhoes-no-2o-dia.shtml) · [InfoMoney](https://www.infomoney.com.br/brasil/segundo-leilao-de-baterias-contrata-mais-824-mw-e-r55-bi-em-investimentos/) · [CNN Brasil](https://www.cnnbrasil.com.br/infra/segundo-leilao-de-baterias-contrata-8242-mw-e-movimenta-r-55-bilhoes/) · [Poder360](https://www.poder360.com.br/poder-energia/2a-fase-do-leilao-de-baterias-contrata-824-mw-e-tera-aportes-de-r-5-bi/)  
 
-**5. Brasileiro acusado de atacar agentes da Marinha argentina será extraditado do Uruguai**  
-notícia `87` · mundo · Brasil · 4 veículos · g1  
-José Anderson Vielmo Lopes é acusado de fazer parte de um grupo que atacou oficiais da guarda costeira da Argentina. Reprodução/ Um brasileiro de 33 anos acusado de participar de um ataque a tiros contra agentes da Prefeitura Naval Argentina (a guarda costeira  
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração █████████· · recência ██████████ · calor ██████····  
-> ⚠️ Há investigação em curso: fale "suspeito de", "segundo a polícia" — nunca afirme culpa.  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/02/brasileiro-acusado-de-atacar-agentes-da-marinha-argentina-sera-extraditado-do-uruguai.ghtml)  
-Cobertura: [g1](https://g1.globo.com/mundo/noticia/2026/12/02/brasileiro-acusado-de-atacar-agentes-da-marinha-argentina-sera-extraditado-do-uruguai.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss) · [CNN Brasil](https://www.cnnbrasil.com.br/infra/a-nova-economia-sera-eletrica-e-o-brasil-pode-liderar/) · [Exame](https://exame.com/tecnologia/golpes-online-podem-custar-ate-r-162-bilhoes-a-economia-do-brasil-diz-estudo/)  
+**4. Lula lê cartaz com pedido por ministra negra no STF, mas diz que não é necessário 'pressa' porque ele terá 4 indicações a fazer**  
+notícia `92` · politica · Brasil · 5 veículos · g1  
+Lula lê cartaz com pedido por ministra negra no STF e diz que 'não é necessário pressa' O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que não precisa "ter pressa" para indicar uma mulher negra para o Supremo Tribunal Federal (STF),   
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml)  
+Cobertura: [g1 (13)](https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml) · [Folha de S.Paulo (6)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/frederico-vasconcelos/2026/12/leitores-avaliam-decisao-de-lula-ao-adiar-indicacao-para-o-stf.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c6n9081rw73no?at_medium=RSS&at_campaign=rss) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/lula-reage-a-pedidos-de-ministra-negra-no-stf-nao-podem-ter-pressa/) · [Intercept Brasil](https://www.intercept.com.br/2026/12/03/e-hora-de-abrir-a-sociedade-o-processo-de-escolha-de-ministros-do-stf/)  
 
-**6. Estudo liga influenciadores de bem‑estar a desinformação nutricional no TikTok e Instagram**  
-notícia `63` · ciencia · Mundo · 1 veículo · Euronews (português)  
-Muitos criadores de conteúdos promoveram suplementos ou outros produtos de saúde, muitas vezes sem revelar se se tratava de publicidade paga.  
+**5. Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel**  
+notícia `92` · politica · Brasil · 5 veículos · g1  
+O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que ficou "feliz" com as derrotas da extrema direita no Brasil, do Partido Republicano, de Donald Trump, nas eleições legislativas dos Estados Unidos, e do primeiro-ministro de Israel, B  
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+> ⚠️ Conteúdo eleitoral: cite a fonte do dado, separe fato de opinião e evite propaganda.  
+[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml)  
+Cobertura: [g1 (5)](https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-gostei-das-eleicoes-no-brasil-mas-gosto-do-lula-diz-trump.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/internacional/lula-cita-putin-xi-e-trump-e-diz-que-nenhum-lider-ajudara-america-do-sul/) · [Poder360](https://www.poder360.com.br/poder-governo/lula-diz-que-ficou-feliz-com-derrotas-de-trump-e-netanyahu/)  
+
+**6. Trump diz que decisão de abater mísseis russos cabe a Varsóvia**  
+notícia `63` · mundo · Mundo · 1 veículo · Euronews (português)  
+Donald Trump comentou os esforços da Polónia para poder abater mísseis e drones russos ainda sobre a Ucrânia, antes de entrarem no espaço aéreo polaco. O presidente dos EUA afirmou que a decisão cabe aos países envolvidos.  
 *Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
 *Sinais:* corroboração ████······ · recência ██████████ · calor ████······  
-[Ler na fonte](https://pt.euronews.com/2026/12/04/estudo-liga-influenciadores-de-bemestar-a-desinformacao-nutricional-no-tiktok-e-instagram)  
+[Ler na fonte](https://pt.euronews.com/2026/12/04/trump-diz-que-decisao-de-abater-misseis-russos-cabe-a-varsovia)  
 
 ## Reserva (não entrou hoje)
 
-- `88` Sob pressão para reforma do Judiciário, Senado articula criação de Conselho Nacional da Defenso — *cota de politica cheia*
-- `88` Leitores avaliam decisão de Lula ao adiar indicação para o STF — *cota de politica cheia*
-- `85` STF deve deixar para 2027 discussão sobre abertura de investigação de ministros por elo com Mas — *ficou fora do corte*
-- `85` Operação contra pirataria digital bloqueia 2,7 mil sites no Brasil e no exterior — *ficou fora do corte*
-- `85` STF discute 2º turno no RJ pela última vez antes da posse de Douglas Ruas — *ficou fora do corte*
-- `84` Justiça autoriza Discord a retomar lives para maiores de 18 anos — *ficou fora do corte*
-- `83` Edmundo González, ex-candidato à Presidência da Venezuela, retorna do exílio após mais de dois  — *ficou fora do corte*
-- `83` São Paulo suspende rodízio de veículos de 21 de dezembro a 8 de janeiro de 2027 — *ficou fora do corte*
+- `92` O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859 — *cota de mundo cheia*
+- `91` Christine Lagarde vai assumir a presidência do Fórum Econômico Mundial — *cota de politica cheia*
+- `90` O STF deve derrubar a lei que reduz as penas dos condenados pelo 8 de Janeiro? NÃO — *cota de politica cheia*
+- `89` Incêndio mata 5 no principal centro de armas nucleares da Rússia — *cota de mundo cheia*
+- `89` Planalto confirma show de Roger Waters, ex-Pink Floyd, na posse de Lula — *cota de politica cheia*
+- `88` Ex-conselheiro de Trump é condenado a 6 meses de prisão por ter retido informações sigilosas — *ficou fora do corte*
+- `88` Saem regras do fim da escala 6x1 para telemarketing, petroleiros e outros; veja lista de profis — *ficou fora do corte*
+- `88` TSE tem maioria para aprovar contas de Lula e Alckmin; julgamento continua — *ficou fora do corte*
 
 ## Fontes que não responderam
 
-- Estadão: `HTTP 404`
 - UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
+- Estadão: `HTTP 404`
 - Nexo Jornal: `HTTP 404`
 - CNN Brasil Internacional: `HTTP 404`
 
