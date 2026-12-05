@@ -1,68 +1,69 @@
 # Radar de Notícias — 2026-12-04
-*Fechado às 16:25 (horário de Brasília) · 1208 matérias lidas · 757 pautas identificadas · 18 fontes ativas*
+*Fechado às 23:02 (horário de Brasília) · 1190 matérias lidas · 732 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco**  
-notícia `94` · mundo · Brasil · 9 veículos · g1  
-Javier Milei fala em cúpula do Mercosul REUTERS A Argentina assumiu nesta sexta-feira (4) a presidência rotativa do Mercosul, até então exercida pelo Uruguai. Na cerimônia de transmissão do cargo, em Montevidéu, o presidente Javier Milei fez um discurso em for  
-*Por que entrou:* 9 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**1. Quatro ministros do Supremo validam lei que pode reduzir penas de condenados por atos golpistas, incluindo a de Jair Bolsonaro**  
+notícia `94` · politica · Brasil · 6 veículos · g1  
+Começa julgamento sobre constitucionalidade da Lei de Dosimetria, que pode reduzir pena do ex-presidente Bolsonaro Começou nesta sexta-feira (4) o julgamento das ações que questionam a Lei da Dosimetria, aprovada pelo Congresso em dezembro de 2025. Quatro mini  
+*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml)  
-Cobertura: [g1 (19)](https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml) · [Folha de S.Paulo (8)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/europa-difama-carne-do-mercosul-para-mascarar-sua-baixa-competitividade-diz-lula.shtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras) · [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/em-indireta-a-argentina-lula-diz-que-brasil-pode-fazer-acordos-fora-do-mercosul-e-ameaca-aumentar-controle-alfandegario.ghtml) · [Agência Brasil Internacional](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul) · [RFI Brasil](https://www.rfi.fr/br/am%C3%A9ricas/20261204-lula-acusa-parceiros-de-violar-regras-do-mercosul-e-anuncia-negocia%C3%A7%C3%B5es-bilaterais-do-brasil-al%C3%A9m-do-bloco)  
+> ⚠️ Financeiro: não é recomendação de investimento — diga isso na tela.  
+[Ler na fonte](https://g1.globo.com/jornal-nacional/noticia/2026/12/04/quatro-ministros-do-supremo-validam-lei-que-pode-reduzir-penas-de-condenados-por-atos-golpistas-incluindo-a-de-jair-bolsonaro.ghtml)  
+Cobertura: [g1 (9)](https://g1.globo.com/jornal-nacional/noticia/2026/12/04/quatro-ministros-do-supremo-validam-lei-que-pode-reduzir-penas-de-condenados-por-atos-golpistas-incluindo-a-de-jair-bolsonaro.ghtml) · [Folha de S.Paulo (15)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/este-crime-chamado-supremo.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss) · [Valor Econômico (2)](https://valor.globo.com/politica/noticia/2026/12/04/analise-moraes-ajusta-discurso-ao-votar-por-validade-da-lei-da-dosimetria.ghtml) · [Euronews (português)](https://pt.euronews.com/2026/12/04/espanha-supremo-rejeita-queixa-do-vox-contra-sanchez-e-ministro-da-justica) · [Intercept Brasil](https://www.intercept.com.br/2026/12/03/e-hora-de-abrir-a-sociedade-o-processo-de-escolha-de-ministros-do-stf/)  
 
-**2. Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%**  
-notícia `93` · mundo · Brasil · 4 veículos · g1  
-A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro de 2026. O resultado é 33% maior que o saldo de US$ 5,76 bilhões registrado no mesmo mês do ano passado. As exportações somaram US$ 35,04 bilhões, com crescimento de 24,4% na co  
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; 5 matérias em 0.57h  
-*Sinais:* corroboração █████████· · recência █████████· · calor ██████████  
-[Ler na fonte](https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml)  
-Cobertura: [g1 (2)](https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml) · [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-766-bi-em-novembro-2o-melhor-resultado-para-o-mes.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/macroeconomia/balanca-comercial-tem-superavit-de-us-76-bi-em-novembro-alta-de-33/) · [Poder360](https://www.poder360.com.br/poder-economia/superavit-da-balanca-comercial-sobe-33-e-vai-a-us-766-bi/)  
-
-**3. Leilões de baterias contratam 2,9 GW com investimentos de R$ 20,4 bilhões**  
-notícia `92` · geral · Brasil · 4 veículos · Folha de S.Paulo  
-O segundo leilão de baterias , realizado nesta sexta-feira (4), contratou 824 MW (megawatts) por R$ 10 bilhões. O certame selecionou 24 projetos de 13 empresas, entre elas Alupar e Neoenergia, com investimentos de R$ 5,5 bilhões. Leia mais (12/04/2026 - 14h07)  
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; 5 matérias em 1.75h  
-*Sinais:* corroboração █████████· · recência █████████· · calor █████████·  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leilao-de-baterias-contrata-investimentos-de-r-204-bilhoes-no-2o-dia.shtml)  
-Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leilao-de-baterias-contrata-investimentos-de-r-204-bilhoes-no-2o-dia.shtml) · [InfoMoney](https://www.infomoney.com.br/brasil/segundo-leilao-de-baterias-contrata-mais-824-mw-e-r55-bi-em-investimentos/) · [CNN Brasil](https://www.cnnbrasil.com.br/infra/segundo-leilao-de-baterias-contrata-8242-mw-e-movimenta-r-55-bilhoes/) · [Poder360](https://www.poder360.com.br/poder-energia/2a-fase-do-leilao-de-baterias-contrata-824-mw-e-tera-aportes-de-r-5-bi/)  
-
-**4. Lula lê cartaz com pedido por ministra negra no STF, mas diz que não é necessário 'pressa' porque ele terá 4 indicações a fazer**  
-notícia `92` · politica · Brasil · 5 veículos · g1  
-Lula lê cartaz com pedido por ministra negra no STF e diz que 'não é necessário pressa' O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que não precisa "ter pressa" para indicar uma mulher negra para o Supremo Tribunal Federal (STF),   
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**2. TSE valida por unanimidade prestação de contas da chapa Lula-Alckmin nas eleições de 2026**  
+notícia `92` · politica · Brasil · 5 veículos · Folha de S.Paulo  
+O TSE (Tribunal Superior Eleitoral) validou nesta sexta-feira (4) a prestação de contas da chapa do presidente Luiz Inácio Lula da Silva (PT) e do vice-presidente Geraldo Alckmin (PSB) nas eleições de 2026. Leia mais (12/04/2026 - 16h56)  
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml)  
-Cobertura: [g1 (13)](https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml) · [Folha de S.Paulo (6)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/frederico-vasconcelos/2026/12/leitores-avaliam-decisao-de-lula-ao-adiar-indicacao-para-o-stf.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c6n9081rw73no?at_medium=RSS&at_campaign=rss) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/lula-reage-a-pedidos-de-ministra-negra-no-stf-nao-podem-ter-pressa/) · [Intercept Brasil](https://www.intercept.com.br/2026/12/03/e-hora-de-abrir-a-sociedade-o-processo-de-escolha-de-ministros-do-stf/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-forma-maioria-para-validar-prestacao-de-contas-da-chapa-lula-alckmin-nas-eleicoes-de-2026.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-forma-maioria-para-validar-prestacao-de-contas-da-chapa-lula-alckmin-nas-eleicoes-de-2026.shtml) · [g1](https://g1.globo.com/politica/noticia/2026/12/04/tse-julga-nesta-sexta-contas-de-lula-e-alckmin-para-destravar-diplomacao.ghtml) · [Valor Econômico (4)](https://valor.globo.com/politica/noticia/2026/12/04/lula-e-alckmin-participam-de-jantar-do-prerrogativas-em-sp.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin) · [Poder360](https://www.poder360.com.br/poder-eleicoes-2026/por-unanimidade-tse-aprova-contas-da-chapa-de-lula-e-alckmin/)  
 
-**5. Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel**  
-notícia `92` · politica · Brasil · 5 veículos · g1  
-O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que ficou "feliz" com as derrotas da extrema direita no Brasil, do Partido Republicano, de Donald Trump, nas eleições legislativas dos Estados Unidos, e do primeiro-ministro de Israel, B  
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**3. O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859**  
+notícia `92` · mundo · Brasil · 9 veículos · g1  
+O presidente da Nvidia, Jensen Huang, prestou depoimento no Senado americano nesta quinta-feira (3) em meio a um escândalo que mistura suspeita de espionagem e disputa tecnológica entre Estados Unidos e China. O caso envolve um relacionamento extraconjugal com  
+*Por que entrou:* 9 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-> ⚠️ Conteúdo eleitoral: cite a fonte do dado, separe fato de opinião e evite propaganda.  
-[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml)  
-Cobertura: [g1 (5)](https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-gostei-das-eleicoes-no-brasil-mas-gosto-do-lula-diz-trump.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/internacional/lula-cita-putin-xi-e-trump-e-diz-que-nenhum-lider-ajudara-america-do-sul/) · [Poder360](https://www.poder360.com.br/poder-governo/lula-diz-que-ficou-feliz-com-derrotas-de-trump-e-netanyahu/)  
+[Ler na fonte](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml)  
+Cobertura: [g1 (8)](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-nvidia-admite-no-senado-dos-eua-que-chips-da-empresa-podem-ser-contrabandeados-para-a-china.shtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml) · [RFI Brasil](https://www.rfi.fr/br/am%C3%A9ricas/20261203-chips-da-nvidia-s%C3%A3o-contrabandeados-para-fora-dos-eua-admite-ceo-durante-audi%C3%AAncia-no-senado) · [Poder360](https://www.poder360.com.br/poder-tech/nvidia-adia-balanco-trimestral-e-admite-falhas-em-investigacao-sobre-ceo/) · [Euronews (português)](https://pt.euronews.com/2026/12/04/estados-unidos-nvidia-enfrenta-novo-teste-apos-inquerito-duro-no-senado)  
 
-**6. Trump diz que decisão de abater mísseis russos cabe a Varsóvia**  
-notícia `63` · mundo · Mundo · 1 veículo · Euronews (português)  
-Donald Trump comentou os esforços da Polónia para poder abater mísseis e drones russos ainda sobre a Ucrânia, antes de entrarem no espaço aéreo polaco. O presidente dos EUA afirmou que a decisão cabe aos países envolvidos.  
-*Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
-*Sinais:* corroboração ████······ · recência ██████████ · calor ████······  
-[Ler na fonte](https://pt.euronews.com/2026/12/04/trump-diz-que-decisao-de-abater-misseis-russos-cabe-a-varsovia)  
+**4. Lula se encontra com todos os líderes do Mercosul, menos com Milei**  
+notícia `92` · mundo · Brasil · 11 veículos · Folha de S.Paulo  
+Em viagem ao Uruguai para a 69ª Cúpula do Mercosul , o presidente Luiz Inácio Lula da Silva (PT) fez reuniões bilaterais com todos os presidentes dos países-membros do bloco nesta sexta-feira (4), com exceção do argentino Javier Milei . Leia mais (12/04/2026 -  
+*Por que entrou:* 11 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml)  
+Cobertura: [Folha de S.Paulo (6)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml) · [g1 (26)](https://g1.globo.com/mundo/noticia/2026/12/04/video-milei-quebra-martelo-do-mercosul-ao-encerrar-encontro-de-presidentes.ghtml) · [Valor Econômico (3)](https://valor.globo.com/brasil/noticia/2026/12/04/analise-lula-ameaca-barrar-produtos-argentinos-e-deixar-o-mercosul-acabar.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss) · [Agência Brasil Internacional](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul)  
+
+**5. Lotofácil 3846: seis apostas de MT acertam 14 números e ganham até R$ 3,6 mil**  
+notícia `88` · geral · Brasil · 3 veículos · g1  
+Lotofácil Millena Sartori/g1 Seis apostas feitas em Mato Grosso acertaram 14 dos 15 números sorteados no concurso 3846 da Lotofácil, realizado nesta sexta-feira (4). Os prêmios variam de R$ 1.844,85 a R$ 3.689,70. Duas apostas de Água Boa foram premiadas com R  
+*Por que entrou:* 3 veículos cobrindo; publicada nas últimas horas; 7 matérias em 1.49h  
+*Sinais:* corroboração ████████·· · recência █████████· · calor ██████████  
+[Ler na fonte](https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/lotofacil-3846-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-36-mil.ghtml)  
+Cobertura: [g1](https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/lotofacil-3846-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-36-mil.ghtml) · [InfoMoney (4)](https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1364-sorteado-nesta-sexta-feira-4/) · [Olhar Digital (2)](https://olhardigital.com.br/2026/12/04/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7178-sexta-04-12/)  
+
+**6. Israel: com prazo final se aproximando, Eisenkot cogita propor ‘governo de emergência’**  
+notícia `64` · politica · Mundo · 2 veículos · RFI Brasil  
+Enquanto as negociações para a formação do novo governo de Israel continuam com poucos avanços, Gadi Eisenkot, encarregado de formar o gabinete, afirmou que espera apresentar uma definição até domingo (6), dentro do prazo final estabelecido. O impasse se dá ap  
+*Por que entrou:* 2 veículos cobrindo; fonte RFI Brasil; ainda fresca  
+*Sinais:* corroboração ██████···· · recência ██████···· · calor █████·····  
+[Ler na fonte](https://www.rfi.fr/br/mundo/20261204-israel-eisenkot-espera-apresentar-novo-governo-antes-do-prazo-final-e-considera-propor-governo-de-emerg%C3%AAncia-se-necess%C3%A1rio)  
+Cobertura: [RFI Brasil](https://www.rfi.fr/br/mundo/20261204-israel-eisenkot-espera-apresentar-novo-governo-antes-do-prazo-final-e-considera-propor-governo-de-emerg%C3%AAncia-se-necess%C3%A1rio) · [Euronews (português)](https://pt.euronews.com/2026/12/04/israel-eisenkot-promete-formar-novo-governo-na-proxima-semana-sem-netanyahu)  
 
 ## Reserva (não entrou hoje)
 
-- `92` O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859 — *cota de mundo cheia*
-- `91` Christine Lagarde vai assumir a presidência do Fórum Econômico Mundial — *cota de politica cheia*
-- `90` O STF deve derrubar a lei que reduz as penas dos condenados pelo 8 de Janeiro? NÃO — *cota de politica cheia*
-- `89` Incêndio mata 5 no principal centro de armas nucleares da Rússia — *cota de mundo cheia*
-- `89` Planalto confirma show de Roger Waters, ex-Pink Floyd, na posse de Lula — *cota de politica cheia*
-- `88` Ex-conselheiro de Trump é condenado a 6 meses de prisão por ter retido informações sigilosas — *ficou fora do corte*
-- `88` Saem regras do fim da escala 6x1 para telemarketing, petroleiros e outros; veja lista de profis — *ficou fora do corte*
-- `88` TSE tem maioria para aprovar contas de Lula e Alckmin; julgamento continua — *ficou fora do corte*
+- `92` PGR apresenta primeira denúncia contra 20 acusados de participarem do esquema de descontos ileg — *cota de politica cheia*
+- `90` Mesmo após Trabuco, Lula segue em negação da crise fiscal — *cota de politica cheia*
+- `89` Christine Lagarde vai assumir a presidência do Fórum Econômico Mundial — *cota de politica cheia*
+- `88` Vocês não podem ter pressa, diz Lula no Uruguai sobre ministra negra no STF — *cota de politica cheia*
+- `88` Presidente do FGC é afastado após divulgação de mensagens que mostram a proximidade entre ele e — *cota de politica cheia*
+- `87` Caça americano cai no estreito de Hormuz; piloto está bem, diz Trump — *cota de mundo cheia*
+- `86` Resumão diário do JN: Pobreza no Brasil atinge menor índice da história, diz IBGE; no Norte, fo — *cota de politica cheia*
+- `86` Incêndio mata 5 no principal centro de armas nucleares da Rússia — *cota de mundo cheia*
 
 ## Fontes que não responderam
 
