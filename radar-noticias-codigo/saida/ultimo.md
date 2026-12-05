@@ -1,69 +1,67 @@
-# Radar de Notícias — 2026-12-04
-*Fechado às 23:02 (horário de Brasília) · 1190 matérias lidas · 732 pautas identificadas · 18 fontes ativas*
+# Radar de Notícias — 2026-12-05
+*Fechado às 07:32 (horário de Brasília) · 1186 matérias lidas · 732 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Quatro ministros do Supremo validam lei que pode reduzir penas de condenados por atos golpistas, incluindo a de Jair Bolsonaro**  
-notícia `94` · politica · Brasil · 6 veículos · g1  
-Começa julgamento sobre constitucionalidade da Lei de Dosimetria, que pode reduzir pena do ex-presidente Bolsonaro Começou nesta sexta-feira (4) o julgamento das ações que questionam a Lei da Dosimetria, aprovada pelo Congresso em dezembro de 2025. Quatro mini  
-*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
-> ⚠️ Financeiro: não é recomendação de investimento — diga isso na tela.  
-[Ler na fonte](https://g1.globo.com/jornal-nacional/noticia/2026/12/04/quatro-ministros-do-supremo-validam-lei-que-pode-reduzir-penas-de-condenados-por-atos-golpistas-incluindo-a-de-jair-bolsonaro.ghtml)  
-Cobertura: [g1 (9)](https://g1.globo.com/jornal-nacional/noticia/2026/12/04/quatro-ministros-do-supremo-validam-lei-que-pode-reduzir-penas-de-condenados-por-atos-golpistas-incluindo-a-de-jair-bolsonaro.ghtml) · [Folha de S.Paulo (15)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/este-crime-chamado-supremo.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss) · [Valor Econômico (2)](https://valor.globo.com/politica/noticia/2026/12/04/analise-moraes-ajusta-discurso-ao-votar-por-validade-da-lei-da-dosimetria.ghtml) · [Euronews (português)](https://pt.euronews.com/2026/12/04/espanha-supremo-rejeita-queixa-do-vox-contra-sanchez-e-ministro-da-justica) · [Intercept Brasil](https://www.intercept.com.br/2026/12/03/e-hora-de-abrir-a-sociedade-o-processo-de-escolha-de-ministros-do-stf/)  
-
-**2. TSE valida por unanimidade prestação de contas da chapa Lula-Alckmin nas eleições de 2026**  
-notícia `92` · politica · Brasil · 5 veículos · Folha de S.Paulo  
-O TSE (Tribunal Superior Eleitoral) validou nesta sexta-feira (4) a prestação de contas da chapa do presidente Luiz Inácio Lula da Silva (PT) e do vice-presidente Geraldo Alckmin (PSB) nas eleições de 2026. Leia mais (12/04/2026 - 16h56)  
+**1. Caça americano cai no estreito de Hormuz; piloto está bem, diz Trump**  
+notícia `93` · mundo · Brasil · 5 veículos · Folha de S.Paulo  
+Um caça F-16 caiu perto do estreito de Hormuz nesta sexta-feira (4), e o piloto foi resgatado por uma embarcação não tripulada americana, informou o jornal Wall Street Journal, citando pessoas a par do assunto. Leia mais (12/04/2026 - 20h51)  
 *Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-forma-maioria-para-validar-prestacao-de-contas-da-chapa-lula-alckmin-nas-eleicoes-de-2026.shtml)  
-Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-forma-maioria-para-validar-prestacao-de-contas-da-chapa-lula-alckmin-nas-eleicoes-de-2026.shtml) · [g1](https://g1.globo.com/politica/noticia/2026/12/04/tse-julga-nesta-sexta-contas-de-lula-e-alckmin-para-destravar-diplomacao.ghtml) · [Valor Econômico (4)](https://valor.globo.com/politica/noticia/2026/12/04/lula-e-alckmin-participam-de-jantar-do-prerrogativas-em-sp.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin) · [Poder360](https://www.poder360.com.br/poder-eleicoes-2026/por-unanimidade-tse-aprova-contas-da-chapa-de-lula-e-alckmin/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/caca-americano-cai-no-estreito-de-hormuz-piloto-esta-bem-diz-trump.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/caca-americano-cai-no-estreito-de-hormuz-piloto-esta-bem-diz-trump.shtml) · [g1](https://g1.globo.com/mundo/noticia/2026/12/04/caca-f-16-dos-eua-cai-perto-do-estreito-de-ormuz-e-piloto-e-resgatado-por-barco-robo-diz-jornal.ghtml) · [RFI Brasil](https://www.rfi.fr/br/mundo/20261205-piloto-de-f-16-%C3%A9-resgatado-com-vida-ap%C3%B3s-queda-perto-de-ormuz-no-ir%C3%A3-eua-investigam-incidente) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/internacional/piloto-dos-eua-e-resgatado-apos-caca-cair-perto-do-estreito-de-ormuz/) · [Euronews (português)](https://pt.euronews.com/2026/12/05/embarcacao-nao-tripulada-resgata-piloto-de-f-16-dos-eua-no-estreito-de-ormuz)  
 
-**3. O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859**  
-notícia `92` · mundo · Brasil · 9 veículos · g1  
-O presidente da Nvidia, Jensen Huang, prestou depoimento no Senado americano nesta quinta-feira (3) em meio a um escândalo que mistura suspeita de espionagem e disputa tecnológica entre Estados Unidos e China. O caso envolve um relacionamento extraconjugal com  
-*Por que entrou:* 9 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+**2. Senado aprova lei genérica e contraditória sobre texto da Bíblia**  
+notícia `91` · politica · Brasil · 7 veículos · Folha de S.Paulo  
+Ambos os trechos a seguir são traduções do mesmo texto grego, os três primeiros versículos do Evangelho de João. Compare-os. Leia mais (12/05/2026 - 07h00)  
+*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
 *Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml)  
-Cobertura: [g1 (8)](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-nvidia-admite-no-senado-dos-eua-que-chips-da-empresa-podem-ser-contrabandeados-para-a-china.shtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml) · [RFI Brasil](https://www.rfi.fr/br/am%C3%A9ricas/20261203-chips-da-nvidia-s%C3%A3o-contrabandeados-para-fora-dos-eua-admite-ceo-durante-audi%C3%AAncia-no-senado) · [Poder360](https://www.poder360.com.br/poder-tech/nvidia-adia-balanco-trimestral-e-admite-falhas-em-investigacao-sobre-ceo/) · [Euronews (português)](https://pt.euronews.com/2026/12/04/estados-unidos-nvidia-enfrenta-novo-teste-apos-inquerito-duro-no-senado)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/reinaldojoselopes/2026/12/senado-aprova-lei-generica-e-contraditoria-sobre-texto-da-biblia.shtml)  
+Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/reinaldojoselopes/2026/12/senado-aprova-lei-generica-e-contraditoria-sobre-texto-da-biblia.shtml) · [g1 (4)](https://g1.globo.com/politica/noticia/2026/12/04/camara-aprova-pec-para-estabelecer-primeira-infancia-como-prioridade-no-brasil.ghtml) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/cmara-aprova-pec-que-refora-proteo-e-direitos-primeira-infncia.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cwvg2jm2959mo?at_medium=RSS&at_campaign=rss) · [Tecnoblog (3)](https://tecnoblog.net/noticias/camara-aprova-prisao-de-ate-6-anos-para-uso-perigoso-de-drones/)  
 
-**4. Lula se encontra com todos os líderes do Mercosul, menos com Milei**  
-notícia `92` · mundo · Brasil · 11 veículos · Folha de S.Paulo  
-Em viagem ao Uruguai para a 69ª Cúpula do Mercosul , o presidente Luiz Inácio Lula da Silva (PT) fez reuniões bilaterais com todos os presidentes dos países-membros do bloco nesta sexta-feira (4), com exceção do argentino Javier Milei . Leia mais (12/04/2026 -  
-*Por que entrou:* 11 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência █████████· · calor ████████··  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml)  
-Cobertura: [Folha de S.Paulo (6)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml) · [g1 (26)](https://g1.globo.com/mundo/noticia/2026/12/04/video-milei-quebra-martelo-do-mercosul-ao-encerrar-encontro-de-presidentes.ghtml) · [Valor Econômico (3)](https://valor.globo.com/brasil/noticia/2026/12/04/analise-lula-ameaca-barrar-produtos-argentinos-e-deixar-o-mercosul-acabar.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cr7823q6wn15o?at_medium=RSS&at_campaign=rss) · [Agência Brasil Internacional](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul)  
+**3. Caixas de leite, isopor e palitos se transformam em vila de Natal de 2 metros com trenzinho e presépio em MS**  
+notícia `91` · esporte · Brasil · 5 veículos · g1  
+Caixas de leite, isopor e palitos viram vila de Natal com trenzinho e presépio A funcionária pública Zeneide de Souza Brito, moradora do bairro Vila Adelina, em Campo Grande, construiu uma vila de Natal em miniatura com cerca de 2 metros de comprimento. A deco  
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+[Ler na fonte](https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/05/caixas-de-leite-isopor-e-palitos-se-transformam-em-vila-de-natal-de-2-metros-com-trenzinho-e-presepio-em-ms.ghtml)  
+Cobertura: [g1 (3)](https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/05/caixas-de-leite-isopor-e-palitos-se-transformam-em-vila-de-natal-de-2-metros-com-trenzinho-e-presepio-em-ms.ghtml) · [Valor Econômico](https://valor.globo.com/empresas/marketing/noticia/2026/12/05/com-investimento-de-r-8-milhoes-natal-do-ibirapuera-pode-atrair-2-milhoes-de-visitantes.ghtml) · [Euronews (português)](https://pt.euronews.com/video/2026/12/04/cisjordania-vila-crista-acende-arvore-de-natal-em-taybeh-apos-ataque-incendiario) · [Exame (3)](https://exame.com/pop/onde-assistir-aos-especiais-de-natal-de-2026-veja-a-programacao/) · [Canaltech](https://canaltech.com.br/games/epic-games-store-inicia-contagem-regressiva-para-jogo-gratis-misterioso-de-natal/)  
 
-**5. Lotofácil 3846: seis apostas de MT acertam 14 números e ganham até R$ 3,6 mil**  
-notícia `88` · geral · Brasil · 3 veículos · g1  
-Lotofácil Millena Sartori/g1 Seis apostas feitas em Mato Grosso acertaram 14 dos 15 números sorteados no concurso 3846 da Lotofácil, realizado nesta sexta-feira (4). Os prêmios variam de R$ 1.844,85 a R$ 3.689,70. Duas apostas de Água Boa foram premiadas com R  
-*Por que entrou:* 3 veículos cobrindo; publicada nas últimas horas; 7 matérias em 1.49h  
-*Sinais:* corroboração ████████·· · recência █████████· · calor ██████████  
-[Ler na fonte](https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/lotofacil-3846-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-36-mil.ghtml)  
-Cobertura: [g1](https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/lotofacil-3846-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-36-mil.ghtml) · [InfoMoney (4)](https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1364-sorteado-nesta-sexta-feira-4/) · [Olhar Digital (2)](https://olhardigital.com.br/2026/12/04/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7178-sexta-04-12/)  
+**4. Este crime chamado Supremo**  
+notícia `90` · politica · Brasil · 6 veículos · Folha de S.Paulo  
+Fachin , Andrei Rodrigues e Gonet são os coautores de uma obra musical de péssimo gosto que deve ser batizada como a "Valsa da Impunidade". Juntos, cada um desempenhando sua função, adiam às calendas a análise dos pedidos de investigação de Alexandre de Moraes  
+*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/este-crime-chamado-supremo.shtml)  
+Cobertura: [Folha de S.Paulo (12)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/este-crime-chamado-supremo.shtml) · [g1 (7)](https://g1.globo.com/politica/noticia/2026/12/04/novos-relatorios-da-pf-sobre-relacao-entre-ministros-do-stf-e-master-podem-arrastar-crise-no-tribunal-para-2027.ghtml) · [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/exclusivo-fachin-diz-que-pode-retomar-dia-17-analise-sobre-ministros-citados-no-caso-master.ghtml) · [Poder360](https://www.poder360.com.br/poder-videos/ajuste-fiscal-dosimetria-no-stf-e-el-nino-por-que-isso-importa/) · [Euronews (português)](https://pt.euronews.com/2026/12/04/espanha-supremo-rejeita-queixa-do-vox-contra-sanchez-e-ministro-da-justica) · [Intercept Brasil](https://www.intercept.com.br/2026/12/03/e-hora-de-abrir-a-sociedade-o-processo-de-escolha-de-ministros-do-stf/)  
 
-**6. Israel: com prazo final se aproximando, Eisenkot cogita propor ‘governo de emergência’**  
-notícia `64` · politica · Mundo · 2 veículos · RFI Brasil  
-Enquanto as negociações para a formação do novo governo de Israel continuam com poucos avanços, Gadi Eisenkot, encarregado de formar o gabinete, afirmou que espera apresentar uma definição até domingo (6), dentro do prazo final estabelecido. O impasse se dá ap  
-*Por que entrou:* 2 veículos cobrindo; fonte RFI Brasil; ainda fresca  
-*Sinais:* corroboração ██████···· · recência ██████···· · calor █████·····  
-[Ler na fonte](https://www.rfi.fr/br/mundo/20261204-israel-eisenkot-espera-apresentar-novo-governo-antes-do-prazo-final-e-considera-propor-governo-de-emerg%C3%AAncia-se-necess%C3%A1rio)  
-Cobertura: [RFI Brasil](https://www.rfi.fr/br/mundo/20261204-israel-eisenkot-espera-apresentar-novo-governo-antes-do-prazo-final-e-considera-propor-governo-de-emerg%C3%AAncia-se-necess%C3%A1rio) · [Euronews (português)](https://pt.euronews.com/2026/12/04/israel-eisenkot-promete-formar-novo-governo-na-proxima-semana-sem-netanyahu)  
+**5. EUA estão ficando mais parecidos com a China**  
+notícia `89` · mundo · Brasil · 6 veículos · Folha de S.Paulo  
+Desde a intervenção sem precedentes do presidente dos Estados Unidos , Donald Trump , para reconduzir Jensen Huang, CEO da Nvidia, à posição que ocupava anteriormente no comando da fabricante de chips líder de mercado, inúmeros analistas começaram a argumentar  
+*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/ian-bremmer/2026/12/eua-estao-ficando-mais-parecidos-com-a-china.shtml)  
+Cobertura: [Folha de S.Paulo (5)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/ian-bremmer/2026/12/eua-estao-ficando-mais-parecidos-com-a-china.shtml) · [g1 (5)](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml) · [RFI Brasil](https://www.rfi.fr/br/am%C3%A9ricas/20261203-chips-da-nvidia-s%C3%A3o-contrabandeados-para-fora-dos-eua-admite-ceo-durante-audi%C3%AAncia-no-senado) · [Tecnoblog](https://tecnoblog.net/noticias/ceo-da-nvidia-admite-que-chips-da-empresa-sao-contrabandeados/) · [Olhar Digital](https://olhardigital.com.br/2026/12/04/pro/nvidia-admite-falhas-de-gestao-e-revela-problemas-em-canal-interno-de-denuncias/)  
+
+**6. Novos vitrais de Notre-Dame atualizam catedral e dividem especialistas em patrimônio francês em Paris**  
+notícia `62` · cotidiano · Mundo · 1 veículo · RFI Brasil  
+Seis anos e meio após o incêndio que devastou parte de Notre-Dame de Paris, a catedral apresenta nesta segunda-feira (7) seis novos vitrais contemporâneos instalados em capelas do lado sul do monumento. Concebidas pela artista francesa Claire Tabouret, as obra  
+*Por que entrou:* publicada nas últimas horas; fonte RFI Brasil; só RFI Brasil publicou  
+*Sinais:* corroboração ████······ · recência █████████· · calor ████······  
+[Ler na fonte](https://www.rfi.fr/br/fran%C3%A7a/20261205-novos-vitrais-de-notre-dame-atualizam-catedral-e-dividem-especialistas-em-patrim%C3%B4nio-franc%C3%AAs-em-paris)  
 
 ## Reserva (não entrou hoje)
 
-- `92` PGR apresenta primeira denúncia contra 20 acusados de participarem do esquema de descontos ileg — *cota de politica cheia*
-- `90` Mesmo após Trabuco, Lula segue em negação da crise fiscal — *cota de politica cheia*
-- `89` Christine Lagarde vai assumir a presidência do Fórum Econômico Mundial — *cota de politica cheia*
-- `88` Vocês não podem ter pressa, diz Lula no Uruguai sobre ministra negra no STF — *cota de politica cheia*
-- `88` Presidente do FGC é afastado após divulgação de mensagens que mostram a proximidade entre ele e — *cota de politica cheia*
-- `87` Caça americano cai no estreito de Hormuz; piloto está bem, diz Trump — *cota de mundo cheia*
-- `86` Resumão diário do JN: Pobreza no Brasil atinge menor índice da história, diz IBGE; no Norte, fo — *cota de politica cheia*
-- `86` Incêndio mata 5 no principal centro de armas nucleares da Rússia — *cota de mundo cheia*
+- `89` 'Uma linha vermelha está sendo cruzada': como a imprensa argentina repercutiu o atrito entre Lu — *cota de mundo cheia*
+- `86` Definição de nova pena a Bolsonaro dependerá do STF após julgamento da Lei da Dosimetria — *cota de politica cheia*
+- `81` Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo — *ficou fora do corte*
+- `79` Educação, trabalho e circulação: relembre como o Talibã restringiu a vida das mulheres no Afega — *ficou fora do corte*
+- `79` Leilões de baterias contratam quase 3 GW com investimentos de R$ 20,4 bilhões — *ficou fora do corte*
+- `78` Vocês não podem ter pressa, diz Lula no Uruguai sobre ministra negra no STF — *ficou fora do corte*
+- `78` Fuzilamento nos EUA: defesa apresenta recurso de emergência para cancelar execução, mas Justiça — *ficou fora do corte*
+- `78` Deputadas dos EUA propõem ampliar cooperação com Brasil contra o crime organizado na Amazônia — *ficou fora do corte*
 
 ## Fontes que não responderam
 
