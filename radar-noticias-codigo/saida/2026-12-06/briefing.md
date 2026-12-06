@@ -1,75 +1,81 @@
 # Radar de Notícias — 2026-12-06
-*Fechado às 05:45 (horário de Brasília) · 1038 matérias lidas · 624 pautas identificadas · 18 fontes ativas*
+*Fechado às 14:48 (horário de Brasília) · 949 matérias lidas · 603 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Veterano de guerra, conselheiro afastado: quem é Michael Waltz, novo porta-voz da Casa Branca**  
-notícia `90` · mundo · Brasil · 5 veículos · g1  
-Deputado Michael Waltz discursa durante convenção nacional republicana, em julho de 2024. REUTERS/Mike Segar/File Photo O presidente dos Estados Unidos, Donald Trump, anunciou no sábado (5) que Michael Waltz, atual embaixador dos EUA na Organização das Nações   
+**1. Lula usa óculos escuros em live após plástica nas pálpebras e diz estar livre do câncer de pele**  
+notícia `93` · politica · Brasil · 7 veículos · Folha de S.Paulo  
+O presidente Lula (PT) usou óculos escuros na live realizada neste domingo (6) com o deputado federal André Janones (Rede-MG) em decorrência da operação que fez nas pálpebras no sábado (5). Leia mais (12/06/2026 - 14h23)  
+*Por que entrou:* 7 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+> ⚠️ Há investigação em curso: fale "suspeito de", "segundo a polícia" — nunca afirme culpa.  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-usa-oculos-escuros-em-live-apos-plastica-nas-palpebras-e-diz-estar-livre-do-cancer-de-pele.shtml)  
+Cobertura: [Folha de S.Paulo (6)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-usa-oculos-escuros-em-live-apos-plastica-nas-palpebras-e-diz-estar-livre-do-cancer-de-pele.shtml) · [g1 (3)](https://g1.globo.com/politica/noticia/2026/12/06/lula-diz-que-conversara-com-partidos-aliados-nesta-semana-para-formar-governo.ghtml) · [Valor Econômico (4)](https://valor.globo.com/politica/noticia/2026/12/06/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana.ghtml) · [InfoMoney](https://www.infomoney.com.br/politica/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados/) · [CNN Brasil (3)](https://www.cnnbrasil.com.br/politica/ministerio-da-seguranca-precisara-de-dinheirinho-extra-da-fazenda-diz-lula/) · [Poder360 (2)](https://www.poder360.com.br/poder-governo/lula-diz-estar-livre-de-cancer-de-pele-apos-retirar-5-manchas/)  
+
+**2. Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira**  
+notícia `92` · mundo · Brasil · 5 veículos · g1  
+Lula aparece de chapéu e óculos escuros em live após procedimentos médicos YouTube/Reprodução O presidente Luiz Inácio Lula da Silva reafirmou, em transmissão neste domingo (6), críticas a líderes políticos como Emmanuel Macron (França), Javier Milei (Argentin  
 *Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
 *Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/06/veterano-de-guerra-conselheiro-afastado-quem-e-michael-waltz-novo-porta-voz-da-casa-branca.ghtml)  
-Cobertura: [g1 (3)](https://g1.globo.com/mundo/noticia/2026/12/06/veterano-de-guerra-conselheiro-afastado-quem-e-michael-waltz-novo-porta-voz-da-casa-branca.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quem-e-mike-waltz-embaixador-na-onu-com-carreira-militar-escolhido-como-porta-voz-de-trump.shtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/05/trump-escolhe-michael-waltz-como-novo-secretrio-de-imprensa-da-casa-branca.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/analise-o-que-mike-waltz-ganha-como-secretario-de-imprensa-de-trump/) · [Euronews (português)](https://pt.euronews.com/2026/12/05/estados-unidos-trump-nomeia-mike-waltz-porta-voz-da-casa-branca)  
+[Ler na fonte](https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml)  
+Cobertura: [g1 (14)](https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml) · [Folha de S.Paulo (7)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/discurso-do-lula-no-mercosul-sinaliza-para-base-de-milei-na-argentina-diz-especialista.shtml) · [Valor Econômico (2)](https://valor.globo.com/brasil/noticia/2026/12/04/analise-lula-ameaca-barrar-produtos-argentinos-e-deixar-o-mercosul-acabar.ghtml) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/politica/lula-chama-de-asneira-fala-de-macron-sobre-carne-brasileira/) · [Euronews (português)](https://pt.euronews.com/2026/12/04/lula-avisa-milei-acordos-comerciais-unilaterais-ultrapassam-linha-vermelha-no-mercosul)  
 
-**2. Grêmio x Palmeiras: veja como serão o transporte, a previsão do tempo e os horários do jogo neste domingo**  
-notícia `87` · esporte · Brasil · 4 veículos · g1  
-Estádio Mané Garrincha, em Brasília Marcelo Braga Torcedores do Grêmio e do Palmeiras poderão usar ônibus e metrô gratuitamente durante a final da Copa do Brasil de futebol masculino neste domingo (6), em Brasília. ⚽⚽⚽ Com público estimado de aproximadamente 5  
+**3. Mega-Sena 3095: Quatro apostas de SC acertam a quina; veja valores**  
+notícia `89` · geral · Brasil · 4 veículos · g1  
+Aposta do interior do Ceará ganha R$ 128 milhões na Mega-Sena Quatro apostas de Santa Catarina bateram na trave e acertaram cinco dos seis números sorteados no concurso 3095 da Mega-Sena realizado na manhã deste domingo (6). Os sortudos são das cidades de Auro  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração █████████· · recência █████████· · calor ████████··  
+[Ler na fonte](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/06/mega-sena-3095-apostas-sc-acertam-veja-valores.ghtml)  
+Cobertura: [g1 (10)](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/06/mega-sena-3095-apostas-sc-acertam-veja-valores.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/confira-a-partir-das-11h-deste-domingo-6-o-resultado-do-concurso-3095-da-mega-sena.shtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas) · [InfoMoney](https://www.infomoney.com.br/consumo/mega-sena-premio-ceara-128-milhoes-quanto-rende-poupanca-cdb-tesouro/)  
+
+**4. Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim**  
+notícia `87` · politica · Brasil · 4 veículos · g1  
+Presidente da Nvidia reconhece contrabando de chips para a China O diretor da Agência Central de Inteligência dos Estados Unidos (CIA, na sigla em inglês), John Ratcliffe, afirmou neste sábado (5) que cidadãos chineses são obrigados pela legislação do país a c  
 *Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
 *Sinais:* corroboração █████████· · recência █████████· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/gremio-x-palmeiras-veja-como-serao-o-transporte-a-previsao-do-tempo-e-os-horarios-do-jogo-neste-domingo.ghtml)  
-Cobertura: [g1](https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/gremio-x-palmeiras-veja-como-serao-o-transporte-a-previsao-do-tempo-e-os-horarios-do-jogo-neste-domingo.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-nas-nuvens-e-gremio-aliviado-decidem-copa-do-brasil.shtml) · [CNN Brasil](https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/gremio-pode-virar-maior-campeao-da-copa-do-brasil-palmeiras-quer-5o-titulo/) · [ge (Globo Esporte) (3)](https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/final-da-copa-do-brasil-gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml)  
+[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml)  
+Cobertura: [g1 (2)](https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/diretor-da-cia-confirma-lacos-de-alice-huang-com-a-inteligencia-chinesa.shtml) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/diretor-da-cia-diz-que-lei-chinesa-o-fez-suspeitar-que-alice-huang-e-espia/) · [Olhar Digital](https://olhardigital.com.br/2026/12/06/pro/chefe-da-cia-cita-lei-chinesa-ao-comentar-suspeitas-no-caso-nvidia/)  
 
-**3. China tenta proibir que pessoas se apaixonem por robôs**  
-notícia `87` · mundo · Brasil · 6 veículos · g1  
-'Terceirizar' a vida para a IA pode ser um problema? A China propôs novas regras para impedir que pessoas se apaixonem por robôs. De acordo com as propostas do Ministério da Indústria e Tecnologia da Informação (MIIT, na sigla em inglês), que buscam conter o q  
-*Por que entrou:* 6 veículos cobrindo; ainda fresca; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ████████·· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml)  
-Cobertura: [g1 (4)](https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/incendio-em-tunel-mata-26-pessoas-na-china-veja-videos.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c6kgdn0jnqjpo?at_medium=RSS&at_campaign=rss) · [RFI Brasil](https://www.rfi.fr/br/mundo/20261205-inc%C3%AAndio-em-t%C3%BAnel-rodovi%C3%A1rio-deixa-dezenas-de-mortos-e-feridos-na-china) · [Euronews (português)](https://pt.euronews.com/2026/12/05/incendio-em-tunel-de-autoestrada-na-china-mata-pelo-menos-26-pessoas) · [TecMundo](https://www.estadao.com.br/tecmundo/inteligencia-artificial/china-tera-regras-para-impedir-relacoes-emocionais-de-pessoas-com-robos/)  
+**5. Grêmio x Palmeiras: Onde assistir à final da Copa do Brasil?**  
+notícia `84` · esporte · Brasil · 3 veículos · InfoMoney  
+O jogo será disputado neste domingo (6), a partir das 16h The post Grêmio x Palmeiras: Onde assistir à final da Copa do Brasil? appeared first on InfoMoney .  
+*Por que entrou:* 3 veículos cobrindo; publicada nas últimas horas; fonte InfoMoney  
+*Sinais:* corroboração ████████·· · recência ██████████ · calor ████████··  
+[Ler na fonte](https://www.infomoney.com.br/esportes/gremio-palmeiras-copa-brasil-onde-assistir-final/)  
+Cobertura: [InfoMoney](https://www.infomoney.com.br/esportes/gremio-palmeiras-copa-brasil-onde-assistir-final/) · [ge (Globo Esporte) (8)](https://ge.globo.com/futebol/copa-do-brasil/jogo/06-12-2026/gremio-palmeiras.ghtml) · [Poder360](https://www.poder360.com.br/poder-sportsmkt/saiba-quanto-vai-ganhar-o-campeao-da-copa-do-brasil/)  
 
-**4. O melhor conselho de Warren Buffett**  
-notícia `87` · geral · Brasil · 4 veículos · Folha de S.Paulo  
-Foi-se, aos 96 anos, Warren Buffett , o bilionário mais sagaz, espirituoso e simples dos últimos séculos. Ler qualquer coisa a seu respeito é uma aula, seja sobre economia ou sobre modo de vida. Leia mais (12/05/2026 - 23h00)  
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração █████████· · recência █████████· · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml)  
-Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml) · [g1 (2)](https://g1.globo.com/guia/guia-de-compras/lazer/livros/quer-investir-como-warren-buffett-4-livros-e-1-leitura-de-graca-explicam-o-metodo-dele.ghtml) · [InfoMoney](https://www.infomoney.com.br/business/global/harvard-rejeitou-warren-buffett-em-minutos-ele-disse-que-foi-a-maior-sorte-da-vida/) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/mercado/warren-buffett-e-sepultado-em-omaha-filho-anuncia-homenagem-publica-em-2027/)  
-
-**5. 'Remigração': o que a nova exigência da direita radical significa para os brasileiros que vivem na Espanha**  
-notícia `84` · politica · Brasil · 2 veículos · g1  
-Apoiadores do líder do Partido Popular (PP), Alberto Núñez Feijóo, da oposição espanhola, reagem às pesquisas de boca de urna em frente à sede do partido, no dia da eleição geral em Madri, Espanha, em 29 de novembro de 2026. REUTERS/Juan Medina No dia seguinte  
-*Por que entrou:* publicada nas últimas horas; 2 veículos cobrindo; 4 matérias em 1.0h  
-*Sinais:* corroboração ██████···· · recência █████████· · calor ██████████  
-> ⚠️ Conteúdo eleitoral: cite a fonte do dado, separe fato de opinião e evite propaganda.  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/06/remigracao-o-que-a-nova-exigencia-da-direita-radical-significa-para-os-brasileiros-que-vivem-na-espanha.ghtml)  
-Cobertura: [g1 (2)](https://g1.globo.com/mundo/noticia/2026/12/06/remigracao-o-que-a-nova-exigencia-da-direita-radical-significa-para-os-brasileiros-que-vivem-na-espanha.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-e-a-remigracao-polemica-proposta-de-partido-de-direita-radical-na-espanha-que-avanca-na-europa.shtml)  
-
-**6. Primeira prefeita do Japão a tirar licença-maternidade enfrenta críticas e quer reformar sistema**  
-notícia `63` · mundo · Mundo · 1 veículo · RFI Brasil  
-A licença-maternidade de 16 semanas tirada pela prefeita de Yawata, no oeste do Japão, expôs a falta de regras claras para o afastamento de mulheres que ocupam cargos públicos e a resistência a conciliar liderança e maternidade. Shoko Kawata, de 36 anos, enfre  
-*Por que entrou:* publicada nas últimas horas; fonte RFI Brasil; só RFI Brasil publicou  
-*Sinais:* corroboração ████······ · recência ██████████ · calor ████······  
-[Ler na fonte](https://www.rfi.fr/br/mundo/20261206-primeira-prefeita-do-jap%C3%A3o-a-tirar-licen%C3%A7a-maternidade-enfrenta-cr%C3%ADticas-e-quer-reformar-sistema)  
+**6. Notícias do dia | 6 de dezembro 2026 - Noite**  
+notícia `67` · mundo · Mundo · 1 veículo · Euronews (português)  
+Fique a par das notícias mais importantes de toda a Europa e não só, a 6 de dezembro de 2026 - últimas notícias, notícias de última hora, mundo, negócios, entretenimento, política, cultura, viagens.  
+*Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
+*Sinais:* corroboração ████······ · recência █████████· · calor ███████···  
+[Ler na fonte](https://pt.euronews.com/video/2026/12/06/noticias-do-dia-6-de-dezembro-2026-noite)  
+Cobertura: [Euronews (português) (6)](https://pt.euronews.com/video/2026/12/06/noticias-do-dia-6-de-dezembro-2026-noite)  
 
 ## Reserva (não entrou hoje)
 
-- `83` É Weverton, não Renato, o super-homem do Grêmio — *ficou fora do corte*
-- `83` Lula prometeu aprofundar e consolidar o Mercosul em programa de governo — *ficou fora do corte*
-- `81` Com quase 3 idosos para cada criança, cidade mais envelhecida do Brasil aposta em exercício fís — *ficou fora do corte*
-- `80` O que se sabe sobre execução por fuzilamento de ex-major nos EUA — *ficou fora do corte*
-- `79` Bolsonaro recebe alta do hospital e volta para prisão domiciliar após 16 dias — *ficou fora do corte*
-- `78` Brookfield é investigada no Reino Unido por práticas tributárias — *ficou fora do corte*
-- `78` Fuvest, CCXP e Primavera Sound: veja como fica o trânsito e o transporte público neste domingo  — *ficou fora do corte*
-- `77` Lula opera câncer de pele no braço e faz plástica nas pálpebras — *ficou fora do corte*
+- `84` Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Euro — *cota de politica cheia*
+- `84` Meloni e Le Pen buscam estreitar laços de olho em avanços eleitorais da direita europeia — *cota de politica cheia*
+- `84` São Paulo encaminha ex-Palmeiras para departamento de futebol — *ficou fora do corte*
+- `83` Fuvest começa segunda fase do vestibular da USP neste domingo; veja regras — *ficou fora do corte*
+- `83` Bitcoin se estabiliza após garantias sobre ameaças da IA à criptografia — *ficou fora do corte*
+- `82` Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário — *ficou fora do corte*
+- `82` Lula coloca possíveis presidenciáveis no governo e terá de administrar disputa por sucessão — *ficou fora do corte*
+- `82` Secretário-adjunto do Governo pede exoneração após ser alvo de operação que investiga grilagem  — *ficou fora do corte*
+
+## Já foi pauta nos últimos dias
+
+- O que se sabe sobre execução por fuzilamento de ex-major nos EUA — *ja foi pauta em 2026-12-05*
+- STF tem maioria para validar lei de dosimetria que pode reduzir pena de Bolsonaro — *ja foi pauta em 2026-12-05*
 
 ## Fontes que não responderam
 
-- UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
 - Estadão: `HTTP 404`
-- Nexo Jornal: `HTTP 404`
+- UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
 - CNN Brasil Internacional: `HTTP 404`
+- Nexo Jornal: `HTTP 404`
 
 ---
 *Gerado pelo Radar de Notícias v1.0.0 · perfil: Radar · alvo de 45s por reels*
