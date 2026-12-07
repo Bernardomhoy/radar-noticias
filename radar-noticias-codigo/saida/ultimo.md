@@ -1,70 +1,72 @@
-# Radar de Notícias — 2026-12-06
-*Fechado às 21:06 (horário de Brasília) · 845 matérias lidas · 551 pautas identificadas · 18 fontes ativas*
+# Radar de Notícias — 2026-12-07
+*Fechado às 04:57 (horário de Brasília) · 858 matérias lidas · 516 pautas identificadas · 18 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Confira a lista de vencedores da Copa do Brasil; Palmeiras agora é penta**  
-notícia `94` · esporte · Brasil · 5 veículos · Folha de S.Paulo  
-O Palmeiras conquistou na tarde deste domingo (6) o seu quinto título da Copa do Brasil . Leia mais (12/06/2026 - 18h08)  
+**1. O que acontece em Israel após Eisenkot anunciar novo governo e abrir caminho para saída de Netanyahu**  
+notícia `92` · politica · Brasil · 10 veículos · g1  
+Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder Gadi Eisenkot anunciou neste domingo (6) que conseguiu formar um governo em Israel e comunicou a decisão ao presidente do país, Isaac Herzog. O ex-chefe do Estado-Maior das   
+*Por que entrou:* 10 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/07/o-que-acontece-em-israel-apos-eisenkot-anunciar-novo-governo-e-abrir-caminho-para-saida-de-netanyahu.ghtml)  
+Cobertura: [g1 (4)](https://g1.globo.com/mundo/noticia/2026/12/07/o-que-acontece-em-israel-apos-eisenkot-anunciar-novo-governo-e-abrir-caminho-para-saida-de-netanyahu.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-anuncia-novo-governo-em-israel-e-sinaliza-fim-da-era-netanyahu.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/06/eisenkot-tem-at-este-domingo-para-formar-novo-governo-em-israel-e-tentar-encerrar-era-netanyahu.ghtml) · [InfoMoney](https://www.infomoney.com.br/mundo/netanyahu-ameaca-derrubar-eventual-governo-liderado-por-eisenkot/) · [RFI Brasil](https://www.rfi.fr/br/mundo/20261206-gadi-eisenkot-anuncia-forma%C3%A7%C3%A3o-de-nova-coaliz%C3%A3o-de-governo-em-israel)  
+
+**2. LG suspende produção em todas as fábricas do mundo após ataque hacker**  
+notícia `89` · tecnologia · Brasil · 3 veículos · g1  
+Loja da LG na em Seoul, na Coreia do Sul. Ahn Young-joon/AP A fabricante sul-coreana de baterias LG Energy Solution informou nesta segunda-feira que suspendeu a produção em todas as suas fábricas no mundo após detectar um ataque cibernético em seus sistemas de  
+*Por que entrou:* 3 veículos cobrindo; publicada nas últimas horas; 6 matérias em 0.98h  
+*Sinais:* corroboração ████████·· · recência █████████· · calor ██████████  
+[Ler na fonte](https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml)  
+Cobertura: [g1 (3)](https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lg-suspende-producao-de-baterias-no-mundo-apos-ataque-hacker.shtml) · [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/07/ataque-ciberntico-leva-lg-energy-solution-a-suspender-fbricas-no-mundo.ghtml)  
+
+**3. EUA admitem que caça derrubado no Irã foi alvejado por engano por forças americanas**  
+notícia `88` · mundo · Brasil · 5 veículos · Folha de S.Paulo  
+As Forças Armadas dos Estados Unidos informaram neste domingo (6) que um de seus caças F-16, derrubado perto do Irã há dois dias, provavelmente foi alvejado por engano pelas próprias forças. Leia mais (12/06/2026 - 22h15)  
 *Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
-[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-vence-o-gremio-e-conquista-sua-quinta-copa-do-brasil.shtml)  
-Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-vence-o-gremio-e-conquista-sua-quinta-copa-do-brasil.shtml) · [InfoMoney](https://www.infomoney.com.br/esportes/palmeiras-decide-no-1o-tempo-vence-gremio-e-e-pentacampeao-da-copa-do-brasil/) · [CNN Brasil (12)](https://www.cnnbrasil.com.br/esportes/futebol/gremio/renato-gaucho-apos-vice-da-copa-do-brasil-quero-jogar-meu-futevolei/) · [ge (Globo Esporte) (21)](https://ge.globo.com/pb/futebol/copa-do-brasil/noticia/2026/12/06/treze-fecha-lista-de-classificados-para-a-copa-do-brasil-2027-veja-os-128-clubes.ghtml) · [Exame](https://exame.com/esporte/palmeiras-vence-o-gremio-e-e-pentacampeao-da-copa-do-brasil/)  
-
-**2. 6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel**  
-notícia `93` · politica · Brasil · 9 veículos · g1  
-Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder Gadi Eisenkot, de 66 anos, anunciou neste domingo (6) que conseguiu formar uma coalizão de governo e comunicou o resultado ao presidente de Israel, Isaac Herzog. ✅ Siga o ca  
-*Por que entrou:* 9 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml)  
-Cobertura: [g1 (4)](https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml) · [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-reune-frente-heterogenea-e-tera-de-fazer-renuncias-para-liderar-israel.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/06/eisenkot-tem-at-este-domingo-para-formar-novo-governo-em-israel-e-tentar-encerrar-era-netanyahu.ghtml) · [InfoMoney](https://www.infomoney.com.br/mundo/netanyahu-ameaca-derrubar-eventual-governo-liderado-por-eisenkot/) · [RFI Brasil](https://www.rfi.fr/br/mundo/20261206-gadi-eisenkot-anuncia-forma%C3%A7%C3%A3o-de-nova-coaliz%C3%A3o-de-governo-em-israel)  
-
-**3. Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul**  
-notícia `89` · politica · Brasil · 6 veículos · g1  
-Milei durante a Cúpula do Mercosul no Uruguai EITAN ABRAMOVICH / AFP O presidente da Argentina, Javier Milei, publicou neste domingo (6) uma série de mensagens nas redes sociais com críticas ao presidente Luiz Inácio Lula da Silva (PT). Em uma delas, ao republ  
-*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
 *Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml)  
-Cobertura: [g1 (6)](https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml) · [Folha de S.Paulo (4)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-provocacao-milei-acusa-lula-de-ter-abracado-os-que-puseram-duas-bombas-na-argentina.shtml) · [InfoMoney](https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/) · [CNN Brasil](https://www.cnnbrasil.com.br/politica/lula-chama-de-asneira-fala-de-macron-sobre-carne-brasileira/) · [Poder360](https://www.poder360.com.br/poder-internacional/milei-diz-que-lula-abracou-os-que-puseram-duas-bombas-na-argentina/) · [Exame](https://exame.com/mundo/milei-volta-a-criticar-lula-e-diz-que-politica-do-brasil-e-protecionista-e-prejudica-mercosul/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-admitem-que-caca-derrubado-no-ira-foi-alvejado-por-engano-por-forcas-americanas.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-admitem-que-caca-derrubado-no-ira-foi-alvejado-por-engano-por-forcas-americanas.shtml) · [g1](https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml) · [RFI Brasil](https://www.rfi.fr/br/mundo/20261205-piloto-de-f-16-%C3%A9-resgatado-com-vida-ap%C3%B3s-queda-perto-de-ormuz-no-ir%C3%A3-eua-investigam-incidente) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/investigacao-confirma-fogo-amigo-em-incidente-com-caca-f-16-dos-eua-no-ira/) · [Euronews (português)](https://pt.euronews.com/2026/12/07/estados-unidos-caca-abatido-perto-de-ormuz-foi-alvo-incorreto-de-aeronave-aliada)  
 
-**4. Israel diz ter matado chefe militar do Hamas em Gaza**  
-notícia `86` · mundo · Brasil · 6 veículos · g1  
-Israel diz ter matado chefe militar do Hamas em Gaza O Exército de Israel afirmou neste domingo (6) que matou o chefe militar do grupo terrorista Hamas, Nafez Sbeih, em um bombardeio noturno na Faixa de Gaza. ✅ Siga o canal de notícias internacionais do g1 no   
-*Por que entrou:* 6 veículos cobrindo; ainda fresca; peso de fonte alto (g1)  
-*Sinais:* corroboração ██████████ · recência ███████··· · calor ███████···  
-[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/06/israel-diz-ter-matado-chefe-militar-hamas-gaza.ghtml)  
-Cobertura: [g1](https://g1.globo.com/mundo/noticia/2026/12/06/israel-diz-ter-matado-chefe-militar-hamas-gaza.ghtml) · [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/israel-diz-ter-matado-chefe-militar-do-hamas-em-ataque-na-faixa-de-gaza.shtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/06/exrcito-israelense-mata-chefe-do-brao-armado-do-hamas-em-ataque-em-gaza.ghtml) · [Agência Brasil Internacional](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza) · [RFI Brasil](https://www.rfi.fr/br/mundo/20261206-israel-anuncia-morte-de-chefe-militar-do-hamas-em-ataque-contra-edif%C3%ADcio-residencial-em-gaza) · [Euronews (português)](https://pt.euronews.com/2026/12/06/israel-diz-ter-morto-lider-da-ala-militar-do-hamas-em-gaza)  
+**4. Le Pen se aproxima de Meloni e propõe reforma conservadora na União Europeia**  
+notícia `88` · politica · Brasil · 4 veículos · Folha de S.Paulo  
+A francesa Marine Le Pen , candidata da ultradireita à Presidência da França , participou, neste domingo (6), em Roma, de um tradicional evento do partido da primeira-ministra italiana, Giorgia Meloni , com quem manteve uma relação fria nos últimos anos. Le Pe  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
+*Sinais:* corroboração █████████· · recência ██████████ · calor ███████···  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/le-pen-se-aproxima-de-meloni-e-propoe-guinada-a-direita-na-uniao-europeia.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/le-pen-se-aproxima-de-meloni-e-propoe-guinada-a-direita-na-uniao-europeia.shtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/06/meloni-e-le-pen-buscam-estreitar-laos-de-olho-em-avanos-eleitorais-da-direita-europeia.ghtml) · [RFI Brasil (2)](https://www.rfi.fr/br/fran%C3%A7a/20261206-le-pen-fala-em-renascimento-e-reforma-pol%C3%ADtica-da-ue-durante-evento-do-partido-de-meloni-em-roma) · [Euronews (português)](https://pt.euronews.com/2026/12/07/europa-le-pen-e-meloni-reforcam-alianca-da-direita-radical-para-remodelar-a-ue)  
 
-**5. CCXP chega ao fim com trailer de 'Harry Potter' e memes de 'Avenida Brasil'**  
-notícia `84` · cultura · Brasil · 3 veículos · Folha de S.Paulo  
-A CCXP terminou neste domingo (6) com um evento da série " Harry Potter e a Pedra Filosofal ", maior lançamento da TV neste fim de ano. A produção da HBO lança os dois primeiros capítulos no dia do Natal. Leia mais (12/06/2026 - 20h49)  
+**5. EUA não encorajam expectativas de queda dos juros**  
+notícia `82` · economia · Brasil · 3 veículos · Folha de S.Paulo  
+A economia americana continua a surpreender pela resiliência. Mesmo diante de choques globais, no terceiro trimestre de 2026 o Produto Interno Bruto ( PIB ) registrou expansão anualizada de 4,3%, sustentada por consumo e, sobretudo, por investimentos empresari  
 *Por que entrou:* 3 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ████████·· · recência ██████████ · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ccxp-chega-ao-fim-com-trailer-de-harry-potter-e-memes-de-avenida-brasil.shtml)  
-Cobertura: [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ccxp-chega-ao-fim-com-trailer-de-harry-potter-e-memes-de-avenida-brasil.shtml) · [CNN Brasil](https://www.cnnbrasil.com.br/pop/tv/ccxp-26-avenida-brasil-2-comecara-com-luto-e-novo-vilao-na-trama-central/) · [Canaltech](https://canaltech.com.br/entretenimento/filmes-fantasia-com-magia-melhores-harry-potter/)  
+*Sinais:* corroboração ████████·· · recência ██████████ · calor ██████····  
+[Ler na fonte](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/eua-nao-encorajam-expectativas-de-queda-dos-juros.shtml)  
+Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/eua-nao-encorajam-expectativas-de-queda-dos-juros.shtml) · [InfoMoney](https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano/)  
 
-**6. Reino Unido: 13.000 Pais Natal correm pelas ruas de Liverpool na prova festiva**  
-notícia `61` · mundo · Mundo · 1 veículo · Euronews (português)  
-Um mar de 13 000 Pais Natal invadiu Liverpool na 23.ª edição da corrida anual Santa Dash, a 6 de dezembro de 2026; famílias, amigos e cães correram cinco quilómetros festivos  
-*Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
-*Sinais:* corroboração ████······ · recência █████████· · calor ████······  
-[Ler na fonte](https://pt.euronews.com/video/2026/12/06/reino-unido-13000-pais-natal-correm-pelas-ruas-de-liverpool-na-prova-festiva)  
+**6. França: Le Pen lidera sondagens enquanto David Lisnard ganha terreno**  
+notícia `69` · mundo · Mundo · 1 veículo · Euronews (português)  
+A líder da extrema-direita francesa, Marine Le Pen, apelou a que França, Itália e Espanha colaborem para reformar a União Europeia. Encontrou-se com a primeira-ministra italiana, Giorgia Meloni, em Roma, enquanto procura aliados na direita europeia antes das p  
+*Por que entrou:* publicada nas últimas horas; 2 matérias em 0.5h; fonte Euronews (português)  
+*Sinais:* corroboração ████······ · recência █████████· · calor ████████··  
+[Ler na fonte](https://pt.euronews.com/2026/12/07/franca-le-pen-lidera-sondagens-enquanto-david-lisnard-ganha-terreno)  
+Cobertura: [Euronews (português) (2)](https://pt.euronews.com/2026/12/07/franca-le-pen-lidera-sondagens-enquanto-david-lisnard-ganha-terreno)  
 
 ## Reserva (não entrou hoje)
 
-- `86` De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre d — *cota de politica cheia*
-- `82` EUA confirmam que caça F-16 foi atingido por engano por outra aeronave americana em Ormuz — *ficou fora do corte*
-- `82` Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compa — *ficou fora do corte*
-- `81` Fuvest divulga respostas esperadas para questões discursivas do 1º dia da 2ª fase; professores  — *ficou fora do corte*
-- `80` IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhã — *ficou fora do corte*
-- `80` STF tem maioria para validar lei de dosimetria que pode reduzir pena de Bolsonaro — *ficou fora do corte*
-- `80` Le Pen se aproxima de Meloni e propõe reforma conservadora na União Europeia — *ficou fora do corte*
-- `79` Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Euro — *ficou fora do corte*
+- `88` Paulo Dantas renuncia ao Governo de Alagoas para assumir vaga no TCE — *cota de politica cheia*
+- `82` PEC do ajuste vai prever expansão real de gastos abaixo de 2% se dívida pública subir — *cota de politica cheia*
+- `82` Bolsonaristas e petistas rejeitam dosimetria nas redes — *cota de politica cheia*
+- `79` Meta remove mais de 1,5 milhão de contas de menores na Austrália após proibição de redes sociai — *ficou fora do corte*
+- `79` Previsão do tempo hoje para Brasília (DF): sol com muitas nuvens; pancadas de chuva à tarde e à — *ficou fora do corte*
+- `77` Em última reunião do ano, 'Conselhão' de Lula deve propor novas políticas para idosos e impulso — *ficou fora do corte*
+- `76` Israel diz ter matado chefe militar do Hamas em Gaza — *ficou fora do corte*
+- `75` Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do pe — *ficou fora do corte*
 
 ## Já foi pauta nos últimos dias
 
+- Confira a lista de vencedores da Copa do Brasil; Palmeiras agora é penta — *ja foi pauta em 2026-12-06*
 - O que se sabe sobre execução por fuzilamento de ex-major nos EUA — *ja foi pauta em 2026-12-05*
 
 ## Fontes que não responderam
