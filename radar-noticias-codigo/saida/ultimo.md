@@ -1,78 +1,76 @@
-# Radar de Notícias — 2026-12-07
-*Fechado às 18:44 (horário de Brasília) · 1005 matérias lidas · 682 pautas identificadas · 17 fontes ativas*
+# Radar de Notícias — 2026-12-08
+*Fechado às 04:35 (horário de Brasília) · 1019 matérias lidas · 655 pautas identificadas · 17 fontes ativas*
 
 ## Pauta do dia
 
 *Ordenada por valor jornalístico.*
 
-**1. Nasa revela primeiras imagens do telescópio Roman, que promete revolucionar a visão do Universo; veja FOTOS**  
-notícia `94` · ciencia · Brasil · 4 veículos · g1  
-Via Láctea em imagem de mais de 10 bilhões de pixels registrada pelo telescópio Roman. Fotografia reúne 300 milhões de estrelas e foi produzida em menos de 24 horas de observação. NASA A Nasa revelou nesta segunda-feira (7) as primeiras imagens do Nancy Grace   
-*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; 4 matérias em 0.8h  
-*Sinais:* corroboração █████████· · recência ██████████ · calor ██████████  
-[Ler na fonte](https://g1.globo.com/ciencia/noticia/2026/12/07/nasa-imagens-telescopio-roman-veja-fotos.ghtml)  
-Cobertura: [g1](https://g1.globo.com/ciencia/noticia/2026/12/07/nasa-imagens-telescopio-roman-veja-fotos.ghtml) · [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/07/nasa-divulga-primeiras-imagens-de-telescpio-espacial-nancy-grace-roman.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/ciencia/roman-telescopio-da-nasa-100-vezes-mais-potente-que-o-hubble-lancado-para-buscar-novos-mundos-revela-primeiras-imagens/) · [Olhar Digital](https://olhardigital.com.br/2026/12/07/ciencia-e-espaco/nasa-divulga-as-primeiras-imagens-do-telescopio-roman-veja/)  
+**1. Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido**  
+notícia `93` · esporte · Brasil · 8 veículos · g1  
+Reino Unido planeja 'toque de recolher digital' para tirar jovens das redes sociais durante a madrugada O governo britânico confirmou que menores de 16 anos no Reino Unido serão proibidos de ter contas em redes sociais a partir de 26 de maio de 2027. Os minist  
+*Por que entrou:* 8 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência ██████████ · calor ████████··  
+[Ler na fonte](https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml)  
+Cobertura: [g1 (4)](https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/12/01/6570-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468095) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/c9p83d037m68o?at_medium=RSS&at_campaign=rss) · [Valor Econômico (2)](https://valor.globo.com/publicacoes/especiais/inteligencia-artificial/noticia/2026/12/07/ft-como-o-reino-unido-vai-barrar-menores-de-16-anos-nas-redes-sociais.ghtml) · [CNN Brasil](https://www.cnnbrasil.com.br/internacional/reino-unido-proibira-redes-para-menores-de-16-anos-a-partir-de-maio-de-2027/) · [Euronews (português) (4)](https://pt.euronews.com/video/2026/12/08/reino-unido-jogo-de-tenis-de-mesa-em-downing-street-junta-burnham-zelensky-e-amputados)  
 
-**2. Dólar fecha a R$ 5,69 após anúncio de novo pacote fiscal; Bolsa recua pressionada por ações de bancos**  
-notícia `93` · economia · Brasil · 5 veículos · Folha de S.Paulo  
-O dólar fechou o dia em leve queda de 0,21%, cotado a R$ 5,693, com investidores repercutindo os detalhes da segunda etapa do plano de ajuste fiscal apresentado pelo governo . Em entrevista coletiva realizada nesta segunda-feira (7), o futuro ministro da Fazen  
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+**2. New York Times processa SpaceX, de Elon Musk, por copiar artigos para treinar IA**  
+notícia `91` · tecnologia · Brasil · 5 veículos · g1  
+New York Times e Elon Musk Jornal Nacional/Reprodução e Gonzalo Fuentes/Reuters O The New York Times NYT.N processou a SpaceXSI SPCX.O em um tribunal federal de São Francisco na segunda-feira, alegando que a empresa de Elon Musk usou indevidamente milhões de a  
+*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração ██████████ · recência █████████· · calor ███████···  
+[Ler na fonte](https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml)  
+Cobertura: [g1 (4)](https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml) · [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/the-new-york-times-compra-rede-social-de-filmes-letterboxd-por-r-18-bilhao.shtml) · [CNN Brasil](https://www.cnnbrasil.com.br/economia/money/tecnologia/new-york-times-processa-empresa-de-musk-por-uso-de-artigos-no-grok/) · [Tecnoblog](https://tecnoblog.net/noticias/new-york-times-compra-o-letterboxd-por-r-19-bilhao/) · [Canaltech](https://canaltech.com.br/mercado/new-york-times-fecha-acordo-para-comprar-letterboxd-por-us-330-milhoes/)  
+
+**3. A troca de poder em Israel e a Era Netanyahu próxima ao fim - O Assunto #1861**  
+notícia `88` · politica · Brasil · 4 veículos · g1  
+Em outubro, os israelenses foram às urnas e votaram para eleger o parlamento do país. Nenhum partido obteve a maioria das cadeiras, mas o presidente, Isaac Herzog, designou o líder da oposição para buscar a formação de um consenso. Neste domingo (6), Gadi Eise  
+*Por que entrou:* 4 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (g1)  
+*Sinais:* corroboração █████████· · recência ██████████ · calor ███████···  
+[Ler na fonte](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/08/a-troca-de-poder-em-israel-e-a-era-netanyahu-proxima-ao-fim-o-assunto-1861.ghtml)  
+Cobertura: [g1 (9)](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/08/a-troca-de-poder-em-israel-e-a-era-netanyahu-proxima-ao-fim-o-assunto-1861.ghtml) · [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-amplia-articulacao-para-formar-governo-em-israel-e-partido-diz-que-apoiaria-novo-ataque-ao-ira.shtml) · [RFI Brasil (2)](https://www.rfi.fr/br/mundo/20261207-ap%C3%B3s-anunciar-forma%C3%A7%C3%A3o-de-novo-governo-de-israel-eisenkot-defende-ataques-contra-ir%C3%A3) · [Euronews (português)](https://pt.euronews.com/2026/12/08/israel-gadi-eisenkot-tenta-alargar-coligacao-para-substituir-netanyahu)  
+
+**4. Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?**  
+notícia `84` · economia · Brasil · 6 veículos · g1  
+Economista analisa pacote fiscal anunciado pelo governo O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta segunda-feira (7/12) um novo pacote de ações para equilibrar as contas públicas, com um conjunto de cortes de gastos e elevação da rec  
+*Por que entrou:* 6 veículos cobrindo; peso de fonte alto (g1); ainda fresca  
+*Sinais:* corroboração ██████████ · recência ███████··· · calor ███████···  
 > ⚠️ Financeiro: não é recomendação de investimento — diga isso na tela.  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-a-espera-de-pec-do-ajuste-fiscal.shtml)  
-Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-a-espera-de-pec-do-ajuste-fiscal.shtml) · [g1](https://g1.globo.com/economia/noticia/2026/12/07/dolar-ibovespa.ghtml) · [Valor Econômico (3)](https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml) · [InfoMoney](https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/) · [Poder360](https://www.poder360.com.br/poder-economia/dolar-reduz-queda-e-fecha-em-r-569-apos-anuncio-de-pec/)  
+[Ler na fonte](https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml)  
+Cobertura: [g1 (2)](https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml) · [Folha de S.Paulo (3)](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-explica-as-medidas-da-segunda-fase-do-ajuste-fiscal-do-governo-lula-4.shtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss) · [Valor Econômico (2)](https://valor.globo.com/politica/noticia/2026/12/07/governo-lula-aposta-em-tramitao-clere-do-novo-pacote-de-ajuste-fiscal-no-congresso.ghtml) · [Exame](https://exame.com/brasil/pacote-fiscal-de-r-645-bilhoes-ate-2030-o-que-propoe-o-governo-lula/) · [TecMundo](https://www.estadao.com.br/tecmundo/big-techs/governo-propoe-taxacao-de-big-techs-em-novo-pacote-fiscal-entenda/)  
 
-**3. SpaceX e Tesla descartam fusão entre as empresas e encerram negociações abruptamente**  
-notícia `93` · tecnologia · Brasil · 6 veículos · Folha de S.Paulo  
-A Tesla informou nesta segunda-feira (7) que encerrou as negociações de fusão com a SpaceX , depois que as duas empresas não chegaram a um acordo sobre termos como a avaliação de mercado, desferindo um possível golpe nos planos do bilionário Elon Musk de unifi  
-*Por que entrou:* 6 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/spacex-e-tesla-descartam-fusao-entre-as-empresas.shtml)  
-Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/spacex-e-tesla-descartam-fusao-entre-as-empresas.shtml) · [g1 (2)](https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&at_campaign=rss) · [InfoMoney](https://www.infomoney.com.br/mercados/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-acao-tsla-cai-forte/) · [Euronews (português)](https://pt.euronews.com/2026/12/07/spacex-e-tesla-encerram-negociacoes-de-fusao-avaliada-em-34-bilioes-de-dolares) · [TecMundo](https://www.estadao.com.br/tecmundo/big-techs/spacex-e-tesla-nao-chegam-a-acordo-e-encerram-negociacoes-para-fusao/)  
-
-**4. Entenda 2ª fase do ajuste fiscal de Lula, que tem trava mais dura para gastos e corte de emendas**  
-notícia `92` · economia · Brasil · 5 veículos · Folha de S.Paulo  
-O novo pacote de medidas de ajuste do governo de Luiz Inácio Lula da Silva (PT) prevê um conjunto de ações para conter gastos e aumentar a arrecadação, com impacto potencial de R$ 100 bilhões no ano que vem. Leia mais (12/07/2026 - 15h23)  
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
+**5. Cobrança de IOF sobre títulos isentos pode encarecer crédito, mas reduz competição com o Tesouro**  
+notícia `84` · politica · Brasil · 5 veículos · Folha de S.Paulo  
+A cobrança de IOF (Imposto sobre Operações Financeiras) sobre títulos de investimento isentos, como LCIs, LCAs, CRIs, CRAs e debêntures incentivadas , pode elevar elevar o custo de captação de empresas dos setores imobiliário, do agronegócio e de infraestrutur  
+*Por que entrou:* 5 veículos cobrindo; peso de fonte alto (Folha de S.Paulo); ainda fresca  
+*Sinais:* corroboração ██████████ · recência ██████···· · calor ████████··  
 > ⚠️ Financeiro: não é recomendação de investimento — diga isso na tela.  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-2a-fase-do-ajuste-fiscal-de-lula-que-tem-trava-mais-dura-para-gastos-e-corte-de-emendas.shtml)  
-Cobertura: [Folha de S.Paulo (7)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/entenda-2a-fase-do-ajuste-fiscal-de-lula-que-tem-trava-mais-dura-para-gastos-e-corte-de-emendas.shtml) · [g1 (4)](https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml) · [BBC News Brasil](https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss) · [Poder360](https://www.poder360.com.br/poder-economia/lula-propoe-elevar-csll-dos-bancos-de-20-para-25-com-ajuste-fiscal/) · [Exame](https://exame.com/brasil/pacote-fiscal-de-r-645-bilhoes-ate-2030-o-que-propoe-o-governo-lula/)  
+[Ler na fonte](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cobranca-de-iof-sobre-titulos-isentos-pode-encarecer-credito-para-empresas-dizem-analistas.shtml)  
+Cobertura: [Folha de S.Paulo (2)](https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cobranca-de-iof-sobre-titulos-isentos-pode-encarecer-credito-para-empresas-dizem-analistas.shtml) · [g1](https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml) · [Valor Econômico (2)](https://valor.globo.com/financas/noticia/2026/12/07/iof-sobre-titulos-isentos-pode-ser-cobrado-na-aplicacao-ou-no-resgate-veja-exemplos.ghtml) · [Agência Brasil (EBC)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca) · [Poder360](https://www.poder360.com.br/poder-economia/governo-quer-cobrar-iof-sobre-novas-aplicacoes-em-lci-e-lca/)  
 
-**5. EUA admitem que caça derrubado no Irã foi alvejado por engano por forças americanas**  
-notícia `92` · politica · Brasil · 5 veículos · Folha de S.Paulo  
-As Forças Armadas dos Estados Unidos informaram neste domingo (6) que um de seus caças F-16, derrubado perto do Irã há dois dias, provavelmente foi alvejado por engano pelas próprias forças. Leia mais (12/06/2026 - 22h15)  
-*Por que entrou:* 5 veículos cobrindo; publicada nas últimas horas; peso de fonte alto (Folha de S.Paulo)  
-*Sinais:* corroboração ██████████ · recência ██████████ · calor ███████···  
-[Ler na fonte](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-admitem-que-caca-derrubado-no-ira-foi-alvejado-por-engano-por-forcas-americanas.shtml)  
-Cobertura: [Folha de S.Paulo](https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-admitem-que-caca-derrubado-no-ira-foi-alvejado-por-engano-por-forcas-americanas.shtml) · [g1](https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml) · [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/07/jd-vance-vice-presidente-dos-eua-ceo-da-nvidia-nunca-esteve-sob-investigacao-do-governo.ghtml) · [CNN Brasil (2)](https://www.cnnbrasil.com.br/internacional/eua-nao-realizam-operacoes-militares-de-grande-escala-no-ira-diz-jd-vance/) · [Olhar Digital](https://olhardigital.com.br/2026/12/07/pro/eua-abrem-investigacao-sobre-alice-huang-apos-caso-com-ceo-da-nvidia/)  
-
-**6. Acusado de corrupção, magnata francês Vincent Bolloré é agredido antes de julgamento em Paris**  
-notícia `66` · politica · Mundo · 2 veículos · RFI Brasil  
-O bilionário Vincent Bolloré, uma das maiores fortunas da França, começou a ser julgado nesta segunda-feira (7), em Paris, sob suspeita de corrupção do presidente do Togo, Faure Gnassingbé, em troca de contratos portuários. Nos últimos anos, o empresário const  
-*Por que entrou:* 2 veículos cobrindo; ainda fresca; fonte RFI Brasil  
-*Sinais:* corroboração ██████···· · recência ███████··· · calor █████·····  
-> ⚠️ Há investigação em curso: fale "suspeito de", "segundo a polícia" — nunca afirme culpa.  
-[Ler na fonte](https://www.rfi.fr/br/mundo/20261207-acusado-de-corrup%C3%A7%C3%A3o-magnata-franc%C3%AAs-vincent-bollor%C3%A9-%C3%A9-agredido-antes-de-julgamento-em-paris)  
-Cobertura: [RFI Brasil](https://www.rfi.fr/br/mundo/20261207-acusado-de-corrup%C3%A7%C3%A3o-magnata-franc%C3%AAs-vincent-bollor%C3%A9-%C3%A9-agredido-antes-de-julgamento-em-paris) · [Euronews (português)](https://pt.euronews.com/2026/12/07/milionario-frances-vincent-bollore-agredido-antes-de-julgamento-por-corrupcao)  
+**6. Alemanha: AfD pode conquistar primeiro estado em votação na Saxónia-Anhalt**  
+notícia `63` · politica · Mundo · 1 veículo · Euronews (português)  
+Bom dia. Luca Bertuzzi escreve a newsletter de hoje. Nesta edição: extrema-direita alemã a três votos de governar um estado pela primeira vez, PPE prepara suspensão do SNS e Bruxelas pondera reajustar relações com o novo governo israelita.  
+*Por que entrou:* publicada nas últimas horas; fonte Euronews (português); só Euronews (português) publicou  
+*Sinais:* corroboração ████······ · recência ██████████ · calor ████······  
+[Ler na fonte](https://pt.euronews.com/2026/12/08/alemanha-afd-pode-conquistar-primeiro-estado-em-votacao-na-saxonia-anhalt)  
 
 ## Reserva (não entrou hoje)
 
-- `92` Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões — *cota de economia cheia*
-- `90` Drone atinge pessoas perto de árvore de Natal na Ucrânia; veja vídeo — *ficou fora do corte*
-- `90` Exportação de carne de frango do Brasil bate recorde, diz associação — *ficou fora do corte*
-- `89` Aprovação de Trump na economia sobe para 27%, aponta pesquisa — *ficou fora do corte*
-- `89` The New York Times fecha acordo para comprar Letterboxd por R$ 1,8 bilhão — *ficou fora do corte*
-- `88` Um dia após renunciar, Paulo Dantas é aprovado para cargo vitalício de R$ 41,8 mil no Tribunal  — *ficou fora do corte*
-- `88` Em última reunião do ano, 'Conselhão' de Lula deve propor novas políticas para idosos e impulso — *ficou fora do corte*
-- `87` Gilmar diverge e vota pela continuidade de ação no STF por 2º turno no RJ; placar está 2 a 1 — *ficou fora do corte*
+- `83` Não há crise fiscal estrita no Brasil, diz Felipe Salto, cotado para equipe de Trabuco na Fazen — *cota de politica cheia*
+- `82` Governo Trump planeja usar indenização milionária do TikTok para construir arco do triunfo — *cota de politica cheia*
+- `82` Valor de R$ 128 milhões na Mega-Sena foi o primeiro prêmio principal vencido em lotérica de Bre — *ficou fora do corte*
+- `82` Valdemar defende Nikolas e diz que ele é fiel a Bolsonaro em meio a atrito com filhos do ex-pre — *ficou fora do corte*
+- `82` Como funciona o negócio da brasileira na lista de mulheres mais poderosas do mundo — *ficou fora do corte*
+- `80` Pacote sinaliza ajuste, mas não corrige desequilíbrio das contas, avaliam economistas — *ficou fora do corte*
+- `80` Lula acusa países da América Latina de serem puxa-sacos dos Estados Unidos — *ficou fora do corte*
+- `79` Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil — *ficou fora do corte*
 
 ## Fontes que não responderam
 
 - Estadão: `HTTP 404`
-- UOL: `ParseError: not well-formed (invalid token): line 5, column 15`
-- CNN Brasil Internacional: `HTTP 404`
 - Nexo Jornal: `HTTP 404`
+- CNN Brasil Internacional: `HTTP 404`
+- UOL: `timeout`
 
 ---
 *Gerado pelo Radar de Notícias v1.0.0 · perfil: Radar · alvo de 45s por reels*
